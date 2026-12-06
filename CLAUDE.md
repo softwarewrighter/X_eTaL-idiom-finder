@@ -365,9 +365,9 @@ change touches (the site, a tool):
 - `cargo clippy --all-targets --all-features -- -D warnings` passes.
 
 A warning is fixed, never silenced (no `#[allow]`), before the commit
-is made, whoever caused it. `just warnings` runs both checks once the
-tooling step lands; the Rust version is pinned in
-`rust-toolchain.toml`.
+is made, whoever caused it. `just warnings` runs both checks; the
+Rust version is pinned in `rust-toolchain.toml`, moved with
+`just toolchain-bump` (docs/toolchain.md).
 
 <!-- X_eTaL-idiom-finder repo-specific policy below: keep it OUTSIDE
      the agentrail markers so `agentrail instructions apply` never
@@ -453,8 +453,8 @@ Read before working:
 
 ## Every step ends with
 
-1. `just gate` passes (once the tooling step lands; before that, the
-   markdown check: `sw-markdown-checker`).
+1. `just gate` passes (the pins, `just warnings`, spelling, markdown;
+   the catalog's tests and the site join it as they land).
 2. Docs updated: README (status), `docs/scope.md` and `docs/plan.md`
    as needed, `CHANGES.md`, `docs/xetal-asks.md`.
 3. `.gitignore` covers new build output (`git status` shows nothing
@@ -480,10 +480,12 @@ X_eTaL-data-structures 8491, X_eTaL-algorithms 8492).
 agentrail status          # current saga state
 agentrail next            # current step + context
 agentrail plan            # the saga plan
-# once the tooling and site steps land:
 just                      # list recipes
 just gate                 # pre-commit gate
-just eval "EXPR"          # evaluate with the known-good xetal
+just versions             # the pins and the binary's version
+just eval "EXPR"          # evaluate with the known-good xetal and X_eTaL-libraries
+just warnings             # no build or clippy warning
+# once the catalog and site steps land:
 just test                 # run and check every catalog entry
 just pages / serve        # build the site into pages/ / serve it on 8493
 just publish              # pages/ as the gh-pages branch (then just check-live)

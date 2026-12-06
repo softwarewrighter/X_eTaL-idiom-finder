@@ -14,13 +14,15 @@ already documents, every one run by the pinned X_eTaL.
    `AGENTS.md` a link to it, `COPYRIGHT` and `LICENSE` as in the
    sibling repositories, the README (intro, overview, status, build,
    copyright, license), `docs/scope.md`, this plan, `CHANGES.md`,
-   `.gitignore`.
+   `.gitignore`. Done.
 2. **tooling.** Pins and tasks as in X_eTaL-algorithms: `XETAL_COMMIT`
    and `LIBRARIES_COMMIT` (the newest pushed commits), `scripts/xetal.sh`
    and `scripts/libraries.sh` cloning into `work/`, the `justfile`
    (`xetal`, `libraries`, `versions`, `eval`, `gate`, `warnings`,
    `spelling`, `status`), `rust-toolchain.toml`, the gate (spelling,
-   markdown, warnings), `docs/xetal-asks.md`.
+   markdown, warnings), `docs/xetal-asks.md`. Done: X_eTaL 915a075,
+   X_eTaL-libraries 1f4cb9d (every library type-checks with that
+   xetal; X_eTaL-libraries itself pins X_eTaL c908ffe).
 3. **catalog.** `catalog/idioms.xtln`, its layout settled against what
    `.xtln` reads and writes; the first entries imported from X_eTaL's
    `docs/idioms.md` and `demos/rosetta/data.xtln` (with their

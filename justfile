@@ -1,0 +1,50 @@
+# X_eTaL-idiom-finder tasks. Recipes call scripts/*.sh, which hold the
+# logic and work without just too. `just` alone lists the recipes.
+
+set positional-arguments
+
+# List the recipes
+default:
+    @just --list
+
+# Get and build xetal at the known-good commit (XETAL_COMMIT): work/xetal, bin/xetal
+xetal:
+    scripts/xetal.sh
+
+# Get X_eTaL-libraries at the known-good commit (LIBRARIES_COMMIT): work/libraries
+libraries:
+    scripts/libraries.sh
+
+# The known-good X_eTaL and X_eTaL-libraries: the pins and the binary's version
+versions: xetal
+    @echo "X_eTaL            $(cat XETAL_COMMIT)"
+    @echo "X_eTaL-libraries  $(cat LIBRARIES_COMMIT)"
+    @bin/xetal --version | head -1
+
+# Evaluate an expression with the known-good xetal, every library on XETAL_PATH: just eval "'+ r_/ 1 2 3"
+eval expr:
+    @scripts/xt eval --ascii -e "$1"
+
+# American spellings only: every tracked file we own, British forms flagged
+spelling:
+    @scripts/check-spelling.py
+
+# The full pre-commit gate
+gate:
+    scripts/gate.sh
+
+# Show the agentrail saga state and the current step
+status:
+    agentrail status
+
+# Show the plan
+plan:
+    @cat docs/plan.md
+
+# The never-deferred checks: no build warning and clippy -D warnings, every Cargo workspace or those under the directories named (docs/toolchain.md)
+warnings *dirs:
+    scripts/check-warnings.sh {{dirs}}
+
+# After rustup update: move rust-toolchain.toml to the new stable (or VERSION) and run the warning check
+toolchain-bump *version:
+    scripts/toolchain-bump.sh {{version}}

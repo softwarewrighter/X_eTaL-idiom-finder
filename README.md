@@ -49,23 +49,33 @@ here, the sources, the catalog's fields and the ways to search.
 
 Starting. The repository has its process (agentrail, `CLAUDE.md`), its
 scope ([`docs/scope.md`](docs/scope.md)) and its plan
-([`docs/plan.md`](docs/plan.md)); no catalog or site yet. Next: the
-pins and tasks, then the catalog's first entries (the idioms X_eTaL's
-own docs already show), then the first page of the finder.
+([`docs/plan.md`](docs/plan.md)), and its tasks: X_eTaL and
+X_eTaL-libraries pinned, `just eval` and the gate. No catalog or site
+yet. Next: the catalog's first entries (the idioms X_eTaL's own docs
+already show), then the first page of the finder.
 
 ## Build
 
-Nothing to build yet. When the tooling lands, X_eTaL and
-X_eTaL-libraries are used at known-good commits (`XETAL_COMMIT`,
-`LIBRARIES_COMMIT`), cloned into `work/` (not tracked), and the site is
-a Rust/Yew app on WebAssembly, as in the sibling repositories:
+X_eTaL and X_eTaL-libraries are used at known-good commits
+(`XETAL_COMMIT`, `LIBRARIES_COMMIT`): `just xetal` clones X_eTaL into
+`work/xetal` and builds `bin/xetal`, `just libraries` clones
+X_eTaL-libraries into `work/libraries`. No copy is tracked.
 
 ```bash
 just                 # list the tasks
 just xetal           # get and build xetal at XETAL_COMMIT
+just libraries       # get X_eTaL-libraries at LIBRARIES_COMMIT
+just versions        # the pins and the binary's version
 just eval "'+ r_/ 3 1 4 1 5"
+just gate            # the pre-commit gate: pins, warnings, spelling, markdown
+just warnings        # no build or clippy warning in any Cargo workspace
+```
+
+To come with the catalog and the site, as in the sibling repositories
+(the site is a Rust/Yew app on WebAssembly):
+
+```bash
 just test            # every catalog entry run and checked (reg-rs)
-just gate            # the pre-commit gate
 just pages           # build the site into pages/
 just serve           # the finder at http://127.0.0.1:8493/ (this repository's port)
 just publish         # publish pages/ as the gh-pages branch
@@ -81,6 +91,10 @@ Needs: Rust (cargo, the wasm32-unknown-unknown target),
 - [`docs/scope.md`](docs/scope.md) -- what the finder is, its sources,
   the catalog, searching and running
 - [`docs/plan.md`](docs/plan.md) -- the sagas and their steps
+- [`docs/xetal-asks.md`](docs/xetal-asks.md) -- what this repository
+  needs from X_eTaL
+- [`docs/toolchain.md`](docs/toolchain.md) -- the pinned Rust and the
+  warning checks
 - [`CHANGES.md`](CHANGES.md) -- every commit, newest first
 - [`CLAUDE.md`](CLAUDE.md) (also `AGENTS.md`) -- the agent workflow
   (agentrail sagas) and rules
