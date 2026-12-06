@@ -1,0 +1,1 @@
+Statistics idioms added at the user's request: Maximum, Minimum, Median, Mode written out in X_eTaL, each verified and baselined; counterparts in 11 languages for max/min, Haskell/Rust/Python for median/mode. Catalog now 53 idioms, 49 verified. Preview JSON refreshed.

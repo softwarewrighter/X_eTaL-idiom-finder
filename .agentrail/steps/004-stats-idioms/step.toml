@@ -1,8 +1,9 @@
 number = 4
 slug = "stats-idioms"
-status = "in-progress"
+status = "completed"
 description = "Saga 1 step 4 (inserted at the user's request, 2026-12-06): statistics idioms..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T11:42:14"
-commits = []
+completed_at = "2026-12-06T11:44:49"
+commits = ["7006b2460b2171f7ce628c74e3e4c9e25bc00c84"]
