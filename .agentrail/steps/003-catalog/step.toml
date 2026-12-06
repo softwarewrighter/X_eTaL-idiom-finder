@@ -1,0 +1,8 @@
+number = 3
+slug = "catalog"
+status = "pending"
+description = "Saga 1 step 3: catalog/idioms.xtln. Settle the entry layout (docs/scope.md fi..."
+role = "production"
+context_files = []
+created_at = "2026-12-06T11:09:21"
+commits = []

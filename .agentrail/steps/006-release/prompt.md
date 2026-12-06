@@ -1,0 +1,1 @@
+Saga 1 step 6: release. README status, docs/plan.md review (what Saga 1 taught), Saga 2's steps written (array idioms from FinnAPL, J Phrases, BQNcrate, K idioms with compare-idioms results; then Haskell/Rust; then .xtlm macro idioms; then find by example), asks re-checked; complete the saga and archive.

@@ -1,0 +1,8 @@
+number = 6
+slug = "release"
+status = "pending"
+description = "Saga 1 step 6: release. README status, docs/plan.md review (what Saga 1 taugh..."
+role = "production"
+context_files = []
+created_at = "2026-12-06T11:09:21"
+commits = []

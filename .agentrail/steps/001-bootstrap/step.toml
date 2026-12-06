@@ -1,0 +1,8 @@
+number = 1
+slug = "bootstrap"
+status = "in-progress"
+description = "Saga 1 step 1: the process and the scope. CLAUDE.md with the agentrail briefi..."
+role = "production"
+context_files = []
+created_at = "2026-12-06T11:09:21"
+commits = []
