@@ -1,0 +1,5 @@
+idiom: differences
+program: xs := 1 4 9 16; -2 '- n_wise xs
+output:
+3 5 7
+type: Int

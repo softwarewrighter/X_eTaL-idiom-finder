@@ -1,0 +1,5 @@
+idiom: several-cases
+program: { x -> x = 0 ? "zero"; "other" } 0
+output:
+zero
+type: Char

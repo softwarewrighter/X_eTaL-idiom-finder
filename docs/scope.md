@@ -22,7 +22,9 @@ the catalog:
 
 - runs: it has an example input and the expected output, and the
   pinned X_eTaL produces that output (checked by reg-rs, as every
-  sibling repository checks its programs);
+  sibling repository checks its programs), unless running it needs
+  what a check cannot give (a file, standard input), when it is shown
+  with the reason;
 - has a type: the one the pinned `xetal` infers, pinned as a baseline;
 - says where it comes from: the collection or language it was
   translated from, cited, never copied text;
@@ -76,29 +78,16 @@ scalars, arrays and tuples, and macros stay text to text.
 ## The catalog
 
 One data file, `catalog/idioms.xtln` (the `.xtln` format X_eTaL
-released for exactly this, D233), read by X_eTaL with `[]T_ABLE` and
-`[]L_IST`, by scripts through `xetal data --json`, and by the site at
-build time. Each entry:
-
-| Field | Meaning |
-| ----- | ------- |
-| `id` | a stable slug: `sum`, `run-lengths`, `table-to-definitions` |
-| `name` | a short English name |
-| `kind` | `xtl` or `xtlm` |
-| `category` | arithmetic, searching, sorting, grouping, text, structure, control, composition, macro-generation ... |
-| `tags` | words to search by |
-| `summary` | one sentence: what it does |
-| `xetal` | the X_eTaL source |
-| `input`, `output` | an example and the expected output, as the pinned `xetal` prints it |
-| `type` | the inferred type (pinned by a baseline) |
-| `uses` | X_eTaL-libraries imports it needs, if any |
-| `counterparts` | the same idiom in APL, J, BQN, K, Uiua, Haskell, Rust, Python, Lisp/Scheme, PL/M, HLASM, as applies |
-| `source` | where it comes from (collection, entry, or "X_eTaL docs/idioms.md") |
-| `status` | `verified`, or `not-applicable` with `reason` |
-| `see` | related idioms |
-
-The exact layout is settled in the catalog step, against what `.xtln`
-reads and writes.
+released for exactly this, D233), read by X_eTaL with `d_ata<`,
+`[]T_ABLE` and `[]L_IST`, by scripts through `xetal data --json`, and
+by the site at build time. Each idiom has a key (`sum`,
+`running-sum`), a name, its kind (`xtl` or `xtlm`), a category, tags,
+a summary, its example's input, its X_eTaL, the output and type the
+pinned X_eTaL gives, its source, a status (`verified`, `shown` or
+`not-applicable`, with a reason for the last two), and its
+counterparts in APL, J, BQN, K, Uiua, Haskell, Rust, Python and the
+other languages that apply. [`catalog.md`](catalog.md) has the layout,
+the fields, the checks and how to add an idiom.
 
 ## Finding an idiom
 

@@ -27,7 +27,12 @@ already documents, every one run by the pinned X_eTaL.
    `.xtln` reads and writes; the first entries imported from X_eTaL's
    `docs/idioms.md` and `demos/rosetta/data.xtln` (with their
    counterparts), each run by the pinned `xetal` and checked by reg-rs
-   (output and type baselines); `just test`, `just bless`.
+   (output and type baselines); `just test`, `just bless`. Done: 49
+   idioms (45 verified, 3 shown, 1 not applicable), Haskell
+   counterparts for all, Rust and Python where X_eTaL's tables had
+   none; the file in X_eTaL's canonical form; docs/catalog.md. The
+   example's type is the type of its result (`Int`), not yet the
+   idiom's function type that search by type will want.
 4. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;

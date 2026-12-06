@@ -1,0 +1,5 @@
+idiom: two-arguments
+program: u:p_ow := { b e -> b ^ e }; 2 u:p_ow 10
+output:
+1024
+type: Int

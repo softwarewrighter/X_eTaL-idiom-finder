@@ -1,0 +1,5 @@
+idiom: self
+program: u:f_act := { n -> n < 2 ? 1; n * u:f_act n - 1 }; u:f_act 5
+output:
+120
+type: Int

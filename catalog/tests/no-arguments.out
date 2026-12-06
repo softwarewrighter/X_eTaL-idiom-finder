@@ -1,0 +1,5 @@
+idiom: no-arguments
+program: u:a_nswer := { @ -> 42 }; u:a_nswer @
+output:
+42
+type: Int

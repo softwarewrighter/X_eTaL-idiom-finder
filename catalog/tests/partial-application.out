@@ -1,0 +1,5 @@
+idiom: partial-application
+program: u:p_ow := { b e -> b ^ e }; u:t_woTo := u:p_ow 2; u:t_woTo 10
+output:
+1024
+type: Int

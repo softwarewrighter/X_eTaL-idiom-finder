@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run inner"
+exit_code = 0

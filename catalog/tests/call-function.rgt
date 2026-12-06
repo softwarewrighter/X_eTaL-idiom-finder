@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run call-function"
+exit_code = 0

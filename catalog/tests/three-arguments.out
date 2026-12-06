@@ -1,0 +1,5 @@
+idiom: three-arguments
+program: u:v_olume := { (l, w, h) -> l * w * h }; u:v_olume (2, 3, 4)
+output:
+24
+type: Int

@@ -1,0 +1,5 @@
+idiom: shape
+program: a := 2 3 r_eshape 1 2 3 4 5 6; s_hape a
+output:
+2 3
+type: Int

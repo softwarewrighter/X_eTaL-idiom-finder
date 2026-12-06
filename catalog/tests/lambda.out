@@ -1,0 +1,5 @@
+idiom: lambda
+program: { _r * _r } 4
+output:
+16
+type: Int

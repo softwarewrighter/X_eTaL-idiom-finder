@@ -1,0 +1,5 @@
+idiom: where
+program: b := 0 1 1 0; w_here b
+output:
+2 3
+type: Int

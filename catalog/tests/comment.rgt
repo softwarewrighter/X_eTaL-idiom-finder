@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run comment"
+exit_code = 0

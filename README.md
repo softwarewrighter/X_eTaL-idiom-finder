@@ -50,9 +50,16 @@ here, the sources, the catalog's fields and the ways to search.
 Starting. The repository has its process (agentrail, `CLAUDE.md`), its
 scope ([`docs/scope.md`](docs/scope.md)) and its plan
 ([`docs/plan.md`](docs/plan.md)), and its tasks: X_eTaL and
-X_eTaL-libraries pinned, `just eval` and the gate. No catalog or site
-yet. Next: the catalog's first entries (the idioms X_eTaL's own docs
-already show), then the first page of the finder.
+X_eTaL-libraries pinned, `just eval` and the gate; and its catalog,
+[`catalog/idioms.xtln`](catalog/idioms.xtln): 49 idioms, the ones
+X_eTaL's own docs show (its idioms table and Rosetta stone), each with
+its counterparts in up to eleven languages (APL, BQN, J, K, Uiua,
+Haskell, Rust, Python, JavaScript, Java, C++). 45 run with the pinned
+X_eTaL, their outputs and types checked; 3 are shown but not run
+(reading a file, reading a line, writing a file); 1 is not applicable
+(pattern matching), with the reason. No site yet: next is the first
+page of the finder, searching the catalog and running idioms in the
+browser.
 
 ## Build
 
@@ -67,15 +74,18 @@ just xetal           # get and build xetal at XETAL_COMMIT
 just libraries       # get X_eTaL-libraries at LIBRARIES_COMMIT
 just versions        # the pins and the binary's version
 just eval "'+ r_/ 3 1 4 1 5"
-just gate            # the pre-commit gate: pins, warnings, spelling, markdown
+just test            # the catalog: every idiom run, outputs and types checked (reg-rs)
+just idiom sum       # one idiom: its program, output and type
+just catalog         # the catalog as JSON
+just bless           # create or accept baselines (review the diff!)
+just gate            # the pre-commit gate: pins, catalog, warnings, spelling, markdown
 just warnings        # no build or clippy warning in any Cargo workspace
 ```
 
-To come with the catalog and the site, as in the sibling repositories
-(the site is a Rust/Yew app on WebAssembly):
+To come with the site, as in the sibling repositories (a Rust/Yew app
+on WebAssembly):
 
 ```bash
-just test            # every catalog entry run and checked (reg-rs)
 just pages           # build the site into pages/
 just serve           # the finder at http://127.0.0.1:8493/ (this repository's port)
 just publish         # publish pages/ as the gh-pages branch
@@ -90,6 +100,8 @@ Needs: Rust (cargo, the wasm32-unknown-unknown target),
 
 - [`docs/scope.md`](docs/scope.md) -- what the finder is, its sources,
   the catalog, searching and running
+- [`docs/catalog.md`](docs/catalog.md) -- the catalog's layout and
+  fields, its checks, adding an idiom
 - [`docs/plan.md`](docs/plan.md) -- the sagas and their steps
 - [`docs/xetal-asks.md`](docs/xetal-asks.md) -- what this repository
   needs from X_eTaL

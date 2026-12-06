@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run differences"
+exit_code = 0

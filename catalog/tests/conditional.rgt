@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run conditional"
+exit_code = 0

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run compose"
+exit_code = 0

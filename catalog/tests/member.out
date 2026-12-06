@@ -1,0 +1,5 @@
+idiom: member
+program: x := 2; v := 1 2 3; x m_ember? v
+output:
+1
+type: Bool

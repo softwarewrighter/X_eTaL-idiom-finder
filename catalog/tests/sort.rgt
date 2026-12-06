@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run sort"
+exit_code = 0

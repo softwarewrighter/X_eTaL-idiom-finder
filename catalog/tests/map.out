@@ -1,0 +1,5 @@
+idiom: map
+program: xs := 1 2 3; xs * 2
+output:
+2 4 6
+type: Int

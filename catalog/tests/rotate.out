@@ -1,0 +1,5 @@
+idiom: rotate
+program: v := "ABCDE"; 1 o_- v
+output:
+BCDEA
+type: Char

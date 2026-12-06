@@ -1,0 +1,5 @@
+idiom: format
+program: v := 42; f_ormat v
+output:
+42
+type: Char

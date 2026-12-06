@@ -25,6 +25,22 @@ versions: xetal
 eval expr:
     @scripts/xt eval --ascii -e "$1"
 
+# Check the catalog and run every idiom: its rules, outputs and types, canonical form, reg-rs baselines (catalog/tests)
+test:
+    scripts/test-catalog.sh
+
+# Create missing baselines and accept new output (review the diff!)
+bless:
+    XETAL_BLESS=1 scripts/test-catalog.sh
+
+# Run one idiom with the pinned xetal: its program, output and type: just idiom sum
+idiom id:
+    @scripts/catalog.py run "$1"
+
+# The catalog as JSON, through the .xtln reader
+catalog:
+    @bin/xetal data --json catalog/idioms.xtln
+
 # American spellings only: every tracked file we own, British forms flagged
 spelling:
     @scripts/check-spelling.py

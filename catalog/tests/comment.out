@@ -1,0 +1,5 @@
+idiom: comment
+program: 1 + 1 # note
+output:
+2
+type: Int

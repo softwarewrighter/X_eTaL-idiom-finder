@@ -391,6 +391,8 @@ Read before working:
 - `docs/scope.md` -- what the finder is, the sources, the catalog's
   fields, searching and running, what is out of scope
 - `docs/plan.md` -- the sagas and their steps
+- `docs/catalog.md` -- the catalog's layout, fields, checks, adding an
+  idiom
 - `../X_eTaL/docs/idioms.md`, `../X_eTaL/docs/rosetta.md`,
   `../X_eTaL/demos/rosetta/data.xtln` -- the idioms X_eTaL already
   documents and checks
@@ -485,8 +487,10 @@ just gate                 # pre-commit gate
 just versions             # the pins and the binary's version
 just eval "EXPR"          # evaluate with the known-good xetal and X_eTaL-libraries
 just warnings             # no build or clippy warning
-# once the catalog and site steps land:
 just test                 # run and check every catalog entry
+just idiom ID             # one idiom: program, output, type
+just bless                # create or accept baselines (review the diff!)
+# once the site step lands:
 just pages / serve        # build the site into pages/ / serve it on 8493
 just publish              # pages/ as the gh-pages branch (then just check-live)
 ```

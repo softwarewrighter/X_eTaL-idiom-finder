@@ -1,0 +1,5 @@
+idiom: match
+program: a := 1 2; b := 1 2; a m_atch b
+output:
+1
+type: Bool

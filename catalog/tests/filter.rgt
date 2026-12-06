@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run filter"
+exit_code = 0

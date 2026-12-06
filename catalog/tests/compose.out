@@ -1,0 +1,5 @@
+idiom: compose
+program: u:f_ := { x -> n_eg x }; u:g_ := { x -> x * 2 }; x := 3; 'u:f_ 'u:g_ c_ompose x
+output:
+-6
+type: Int

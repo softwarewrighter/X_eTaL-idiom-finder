@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run each"
+exit_code = 0

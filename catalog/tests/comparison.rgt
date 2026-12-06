@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run comparison"
+exit_code = 0

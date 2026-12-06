@@ -1,0 +1,6 @@
+idiom: print
+program: v := 42; p_rint! v
+output:
+42
+42
+type: Int

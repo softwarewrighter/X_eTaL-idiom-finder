@@ -1,0 +1,5 @@
+idiom: call-function
+program: u:s_q := { x -> x * x }; u:s_q 5
+output:
+25
+type: Int

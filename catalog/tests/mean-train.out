@@ -1,0 +1,5 @@
+idiom: mean-train
+program: v := 1 2 3 4; ['+ r_/ / t_ally] v
+output:
+2.5
+type: Float

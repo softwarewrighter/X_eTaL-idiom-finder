@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run member"
+exit_code = 0

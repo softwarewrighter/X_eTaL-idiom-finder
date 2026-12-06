@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run define-function"
+exit_code = 0

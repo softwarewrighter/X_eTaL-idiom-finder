@@ -1,0 +1,5 @@
+idiom: index-of
+program: v := 3 1 4; x := 4; v i_ndexOf x
+output:
+3
+type: Int

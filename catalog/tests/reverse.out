@@ -1,0 +1,5 @@
+idiom: reverse
+program: v := "ABCDE"; r_ev v
+output:
+EDCBA
+type: Char

@@ -1,0 +1,5 @@
+idiom: join-text
+program: s := "ab"; t := "cd"; s c_at t
+output:
+abcd
+type: Char

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run join-text"
+exit_code = 0

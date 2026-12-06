@@ -1,0 +1,5 @@
+idiom: binding
+program: x := 5; x
+output:
+5
+type: Int

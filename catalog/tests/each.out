@@ -1,0 +1,5 @@
+idiom: each
+program: u:f_ := { x -> n_eg x }; v := 1 2 3; 'u:f_ e_ach v
+output:
+-1 -2 -3
+type: Int

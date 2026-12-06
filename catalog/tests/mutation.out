@@ -1,0 +1,5 @@
+idiom: mutation
+program: x! := 1; x! := x! + 1; x!
+output:
+2
+type: Int

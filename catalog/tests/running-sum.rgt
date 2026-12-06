@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run running-sum"
+exit_code = 0

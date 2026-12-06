@@ -1,0 +1,5 @@
+idiom: power
+program: u:f_ := { x -> x + 1 }; x := 0; u:f_^3 x
+output:
+3
+type: Int

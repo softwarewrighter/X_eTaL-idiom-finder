@@ -1,0 +1,5 @@
+idiom: conditional
+program: { x -> x < 0 ? n_eg x; x } -5
+output:
+5
+type: Int

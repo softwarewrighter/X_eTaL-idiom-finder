@@ -1,0 +1,5 @@
+idiom: comparison
+program: x := 3; x > 0
+output:
+1
+type: Bool

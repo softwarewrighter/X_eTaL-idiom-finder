@@ -1,0 +1,5 @@
+idiom: filter
+program: xs := 1 2 3 4 5 6; (w_here 0 = xs m_od 2) s_elect xs
+output:
+2 4 6
+type: Int

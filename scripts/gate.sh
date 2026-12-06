@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # The pre-commit gate: the known-good X_eTaL and X_eTaL-libraries, the
-# never-deferred warning checks (scripts/check-warnings.sh), American
-# spellings, then ASCII-only markdown for the docs we own. Later steps
-# add the catalog's tests and the site.
+# catalog (scripts/test-catalog.sh: its rules, every idiom run, reg-rs
+# baselines), the never-deferred warning checks
+# (scripts/check-warnings.sh), American spellings, then ASCII-only
+# markdown for the docs we own. The site joins it when it lands.
 #   scripts/gate.sh
 set -euo pipefail
 # A failing command is named, never a silent exit (set -e alone says nothing).
@@ -14,6 +15,7 @@ cd "$root"
 echo "ok: xetal $(cut -c1-7 XETAL_COMMIT), libraries $(cut -c1-7 LIBRARIES_COMMIT)"
 [ "$("$root/scripts/xt" eval --ascii -e "'+ r_/ 1 2 3")" = 6 ] || { echo "FAIL: xetal does not evaluate"; exit 1; }
 echo "ok: xetal evaluates"
+"$root/scripts/test-catalog.sh"
 "$root/scripts/check-warnings.sh" >/dev/null || { "$root/scripts/check-warnings.sh"; exit 1; }
 echo "ok: no warnings"
 "$root/scripts/check-spelling.py" --self-test

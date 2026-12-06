@@ -1,0 +1,5 @@
+idiom: use
+program: "c:" u_se< "Combinators"; c:I_ 5
+output:
+5
+type: Int

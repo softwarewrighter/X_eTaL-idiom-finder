@@ -1,0 +1,5 @@
+idiom: trap
+program: "1 d_iv 0" t_ry< "@ r_ecover< \"-1\""
+output:
+-1
+type: Int
