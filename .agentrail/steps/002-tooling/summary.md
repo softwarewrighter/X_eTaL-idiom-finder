@@ -1,0 +1,1 @@
+Tooling done: X_eTaL pinned 915a075, X_eTaL-libraries 1f4cb9d (all 40 library files type-check with that xetal); xetal.sh, libraries.sh, xt, gate.sh, check-warnings.sh, toolchain-bump.sh, check-spelling.py; justfile; rust-toolchain.toml 1.100.1; .cargo/config.toml; docs/toolchain.md, docs/xetal-asks.md. just gate ok.
