@@ -1,8 +1,9 @@
 number = 1
 slug = "bootstrap"
-status = "in-progress"
+status = "completed"
 description = "Saga 1 step 1: the process and the scope. CLAUDE.md with the agentrail briefi..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T11:09:21"
-commits = []
+completed_at = "2026-12-06T11:11:08"
+commits = ["4af209cccba5f418148e3f3c737384e97cdfac94"]
