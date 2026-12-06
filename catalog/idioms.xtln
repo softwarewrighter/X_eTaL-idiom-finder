@@ -4,9 +4,9 @@
 ## scripts with xetal data --json. Checked by scripts/catalog.py (just test).
 
 ## The idioms, a key each, in alphabetical order of their names.
-idioms := "iota" "lambda" "arithmetic" "binding" "call-function" "comment" "comparison" "compose" "conditional" "count" "define-function" "differences" "each" "filter" "index-of" "inner" "join-text" "map" "match" "member" "mutation" "no-arguments" "format" "outer" "partial-application" "pattern-matching" "power" "print" "read-file" "read-line" "reshape" "reverse" "rotate" "running-sum" "self" "several-cases" "shape" "sort" "sum" "swap" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "use" "where" "write-file"
+idioms := "iota" "lambda" "arithmetic" "binding" "call-function" "comment" "comparison" "compose" "conditional" "count" "define-function" "differences" "each" "filter" "index-of" "inner" "join-text" "map" "match" "max" "median" "member" "min" "mode" "mutation" "no-arguments" "format" "outer" "partial-application" "pattern-matching" "power" "print" "read-file" "read-line" "reshape" "reverse" "rotate" "running-sum" "self" "several-cases" "shape" "sort" "sum" "swap" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "use" "where" "write-file"
 ## The idioms' names, in the same order.
-idiomNames := "1 to n" "Anonymous function" "Arithmetic" "Binding" "Calling a function" "Comment" "Comparison" "Compose" "Conditional" "Count" "Defining a function" "Differences of neighbors" "Each" "Filter" "Index of" "Inner product" "Joining text" "Map" "Match" "Membership" "Mutation" "No arguments" "Number to text" "Outer product" "Partial application" "Pattern matching" "Power (repeat)" "Print" "Read a file" "Read a line" "Reshape" "Reverse" "Rotate" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sum" "Swap arguments" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Use a library" "Where" "Write a file"
+idiomNames := "1 to n" "Anonymous function" "Arithmetic" "Binding" "Calling a function" "Comment" "Comparison" "Compose" "Conditional" "Count" "Defining a function" "Differences of neighbors" "Each" "Filter" "Index of" "Inner product" "Joining text" "Map" "Match" "Maximum" "Median" "Membership" "Minimum" "Mode" "Mutation" "No arguments" "Number to text" "Outer product" "Partial application" "Pattern matching" "Power (repeat)" "Print" "Read a file" "Read a line" "Reshape" "Reverse" "Rotate" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sum" "Swap arguments" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Use a library" "Where" "Write a file"
 ## The languages counterparts are given in, a key each.
 languages := "bqn" "cpp" "apl2" "haskell" "j" "java" "javascript" "k" "python" "rust" "uiua"
 ## The languages' names, in the same order.
@@ -321,6 +321,47 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("max", (
+    ("name", "Maximum"),
+    ("kind", "xtl"),
+    ("category", "statistics"),
+    ("tags", "maximum max largest greatest biggest reduce statistics"),
+    (
+      "summary",
+      "The largest item: the maximum function reduced over the vector."
+    ),
+    ("input", "v := 3 1 4 1 5 9 2 6"),
+    ("xetal", "'m_ax r_/ v"),
+    ("output", "9"),
+    ("type", "Int"),
+    (
+      "source",
+      "Written here (X_eTaL and its counterparts), to complement Train: the mean"
+    ),
+    ("status", "verified")
+  )),
+  ("median", (
+    ("name", "Median"),
+    ("kind", "xtl"),
+    ("category", "statistics"),
+    ("tags", "median middle statistics sort average"),
+    (
+      "summary",
+      "The middle item of the sorted vector, or the mean of the two middle ones for an even count; X_eTaL-libraries' Statistics has it as m_edian."
+    ),
+    ("input", "v := 3 1 4 1 5 9 2 6"),
+    (
+      "xetal",
+      "s := s_ort v; i := (1 2 + t_ally v) d_iv 2; (f_loat '+ r_/ i s_elect s) / 2"
+    ),
+    ("output", "3.5"),
+    ("type", "Float"),
+    (
+      "source",
+      "Written here (X_eTaL and its counterparts), to complement Train: the mean"
+    ),
+    ("status", "verified")
+  )),
   ("member", (
     ("name", "Membership"),
     ("kind", "xtl"),
@@ -334,6 +375,47 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("min", (
+    ("name", "Minimum"),
+    ("kind", "xtl"),
+    ("category", "statistics"),
+    ("tags", "minimum min smallest least reduce statistics"),
+    (
+      "summary",
+      "The smallest item: the minimum function reduced over the vector."
+    ),
+    ("input", "v := 3 1 4 1 5 9 2 6"),
+    ("xetal", "'m_in r_/ v"),
+    ("output", "1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Written here (X_eTaL and its counterparts), to complement Train: the mean"
+    ),
+    ("status", "verified")
+  )),
+  ("mode", (
+    ("name", "Mode"),
+    ("kind", "xtl"),
+    ("category", "statistics"),
+    ("tags", "mode most frequent common count frequency statistics"),
+    (
+      "summary",
+      "The most frequent item (the first of them, in order of appearance, on a tie): each distinct item counted with an equality table."
+    ),
+    ("input", "v := 3 1 4 1 5 9 2 6"),
+    (
+      "xetal",
+      "u := u_nique v; c := '+ r_/ v '= t_able u; (c i_ndexOf 'm_ax r_/ c) s_elect u"
+    ),
+    ("output", "1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Written here (X_eTaL and its counterparts), to complement Train: the mean"
     ),
     ("status", "verified")
   )),
@@ -697,7 +779,7 @@ entry := (
     ("name", "Train: the mean"),
     ("kind", "xtl"),
     ("category", "functions"),
-    ("tags", "mean average train fork tacit point-free"),
+    ("tags", "mean average train fork tacit point-free statistics"),
     ("summary", "The mean, as a train: the sum divided by the count."),
     ("input", "v := 1 2 3 4"),
     ("xetal", "['+ r_/ / t_ally] v"),
@@ -996,6 +1078,30 @@ counterparts := (
     ("rust", "a == b"),
     ("uiua", "≍a b")
   )),
+  ("max", (
+    ("bqn", "⌈´v"),
+    ("cpp", "*std::ranges::max_element(v)"),
+    ("apl2", "⌈/V"),
+    ("haskell", "maximum v"),
+    ("j", ">./ v"),
+    ("java", "Arrays.stream(v).max().getAsInt()"),
+    ("javascript", "Math.max(...v)"),
+    ("k", "|/v"),
+    ("python", "max(v)"),
+    ("rust", "v.iter().max()"),
+    ("uiua", "/↥ v")
+  )),
+  ("median", (
+    (
+      "haskell",
+      "let s = sort v; n = length s in if odd n then fromIntegral (s !! (n `div` 2)) else fromIntegral (s !! (n `div` 2 - 1) + s !! (n `div` 2)) / 2"
+    ),
+    ("python", "statistics.median(v)"),
+    (
+      "rust",
+      "{ let mut s = v.clone(); s.sort(); let n = s.len(); if n % 2 == 1 { s[n / 2] as f64 } else { (s[n / 2 - 1] + s[n / 2]) as f64 / 2.0 } }"
+    )
+  )),
   ("member", (
     ("bqn", "x∊v"),
     ("apl2", "X∊V"),
@@ -1008,6 +1114,27 @@ counterparts := (
     ("python", "x in v"),
     ("rust", "v.contains(&x)"),
     ("uiua", "∊ v x")
+  )),
+  ("min", (
+    ("bqn", "⌊´v"),
+    ("cpp", "*std::ranges::min_element(v)"),
+    ("apl2", "⌊/V"),
+    ("haskell", "minimum v"),
+    ("j", "<./ v"),
+    ("java", "Arrays.stream(v).min().getAsInt()"),
+    ("javascript", "Math.min(...v)"),
+    ("k", "&/v"),
+    ("python", "min(v)"),
+    ("rust", "v.iter().min()"),
+    ("uiua", "/↧ v")
+  )),
+  ("mode", (
+    ("haskell", "head (maximumBy (comparing length) (group (sort v)))"),
+    ("python", "statistics.mode(v)"),
+    (
+      "rust",
+      "{ let mut c = HashMap::new(); for x in &v { *c.entry(x).or_insert(0) += 1; } c.into_iter().max_by_key(|&(_, n)| n).map(|(x, _)| *x) }"
+    )
   )),
   ("mutation", (
     ("cpp", "x += 1;"),

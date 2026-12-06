@@ -1,0 +1,5 @@
+idiom: max
+program: v := 3 1 4 1 5 9 2 6; 'm_ax r_/ v
+output:
+9
+type: Int

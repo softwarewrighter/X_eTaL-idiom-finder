@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run mode"
+exit_code = 0

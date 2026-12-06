@@ -1,0 +1,5 @@
+idiom: median
+program: v := 3 1 4 1 5 9 2 6; s := s_ort v; i := (1 2 + t_ally v) d_iv 2; (f_loat '+ r_/ i s_elect s) / 2
+output:
+3.5
+type: Float

@@ -1,0 +1,5 @@
+idiom: mode
+program: v := 3 1 4 1 5 9 2 6; u := u_nique v; c := '+ r_/ v '= t_able u; (c i_ndexOf 'm_ax r_/ c) s_elect u
+output:
+1
+type: Int

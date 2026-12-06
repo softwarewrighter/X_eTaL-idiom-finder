@@ -36,7 +36,7 @@ empty text for it.
 | ----- | ------- |
 | `name` | the idiom's name, as `idiomNames` gives it |
 | `kind` | `xtl` (an expression idiom) or `xtlm` (a macro idiom) |
-| `category` | arithmetic, arrays, binding, comparing, control, functions, io, modules, scans, searching, syntax, text |
+| `category` | arithmetic, arrays, binding, comparing, control, functions, io, modules, scans, searching, statistics, syntax, text |
 | `tags` | words to search by, separated by spaces |
 | `summary` | one sentence: what it does |
 | `input` | the bindings the example runs with (`v := 1 2 3 4`), if any |

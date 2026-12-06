@@ -33,14 +33,18 @@ already documents, every one run by the pinned X_eTaL.
    none; the file in X_eTaL's canonical form; docs/catalog.md. The
    example's type is the type of its result (`Int`), not yet the
    idiom's function type that search by type will want.
-4. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
+4. **stats-idioms.** (Inserted at the user's request.) Maximum,
+   minimum, median and mode beside the mean, written out in X_eTaL;
+   counterparts in every language for maximum and minimum, in Haskell,
+   Rust and Python for median and mode. Done: 53 idioms, 49 verified.
+5. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
    `just pages`, `just serve` (port 8493), `just browser-check`, in the
    gate.
-5. **publish.** `just publish` (the `gh-pages` branch) and
+6. **publish.** `just publish` (the `gh-pages` branch) and
    `just check-live`; the README's live link; GitHub Pages enabled.
-6. **release.** README status, plan review, Saga 2's steps, archive.
+7. **release.** README status, plan review, Saga 2's steps, archive.
 
 ## Later sagas (outline, not yet steps)
 

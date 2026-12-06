@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run median"
+exit_code = 0

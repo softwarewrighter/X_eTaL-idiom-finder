@@ -1,8 +1,0 @@
-number = 5
-slug = "publish"
-status = "pending"
-description = "Saga 1 step 5: just publish (pages/ as the gh-pages branch's only commit, as ..."
-role = "production"
-context_files = []
-created_at = "2026-12-06T11:09:21"
-commits = []
