@@ -1,1 +1,0 @@
-Saga 1 step 5: just publish (pages/ as the gh-pages branch's only commit, as ../X_eTaL-algorithms/scripts/publish-pages.sh) and just check-live; ask the user to enable GitHub Pages if it is not; the README's live link. Commit, push, complete.

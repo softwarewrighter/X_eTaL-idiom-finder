@@ -10,6 +10,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 agentrail bookkeeping (step complete, saga archive), `vendor` a move
 of the pinned X_eTaL or X_eTaL-libraries.
 
+## 2026-12-07
+
+- 08:35 `chore` Complete step 7 (problem-idioms); step 8 (publish-now, the user's request) inserted and begun.
+- 08:34 `idiom` Problem idioms (Saga 1 step 7, inserted at the user's request): 18 LeetCode and Advent of Code problems as array-language videos solve them (code_report), written here in X_eTaL on small invented inputs (never a puzzle's own input), each run and baselined: LeetCode 1480 Running Sum, 1672 Richest Customer Wealth, 1431 Kids With the Greatest Number of Candies, 771 Jewels and Stones, 485 Max Consecutive Ones (runs partitioned, each box opened and counted), 1512 Number of Good Pairs, 1351 Count Negative Numbers, 1822 Sign of the Product, 1281 Subtract the Product and Sum of Digits, 1470 Shuffle the Array, 1365 Smaller Than the Current Number, 1913 Maximum Product Difference; Advent of Code 2020 day 1, 2021 day 1 (and window sums), 2022 day 1 (largest and top three group sums), 2022 day 6 (a window table tested at rank 1). Their 74 APL, J, BQN, ngn/k and Uiua cells were run in their interpreters, every one agreeing (two corrected and rerun: J's shape needs `(2, n)`, a K lambda applied with `@`). 120 idioms, 116 verified; 18 new baselines. Steps 8 and 9 rewritten: pages/ committed on main and deployed by a GitHub Actions workflow (the user set Pages to deploy from Actions). README, plan.
+
 ## 2026-12-06
 
 - 18:00 `chore` Complete step 6 (array-idioms); step 7 (problem-idioms) is next.

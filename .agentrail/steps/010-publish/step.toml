@@ -1,7 +1,7 @@
-number = 9
+number = 10
 slug = "publish"
 status = "pending"
-description = "Saga 1 step 5: just publish (pages/ as the gh-pages branch's only commit, as ..."
+description = "Saga 1 step 9: publish through GitHub Actions (the user set Pages to deploy f..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T11:09:21"

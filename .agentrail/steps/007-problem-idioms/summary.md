@@ -1,0 +1,1 @@
+18 LeetCode/Advent of Code problem idioms in X_eTaL, verified and baselined; 74 array cells run and agreeing. Catalog 120 idioms, 116 verified. The user asked to publish the current version ASAP: a publish-now step (static catalog page via GitHub Actions, README link and screenshot) goes next, before the Yew site.

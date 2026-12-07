@@ -1,8 +1,9 @@
 number = 7
 slug = "problem-idioms"
-status = "pending"
+status = "completed"
 description = "Saga 1 step 7 (inserted at the user's request, 2026-12-06): idioms from array..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T17:55:53"
-commits = []
+completed_at = "2026-12-07T08:35:00"
+commits = ["9ba2cc17364406d350d82e9f070682d28effbc28"]
