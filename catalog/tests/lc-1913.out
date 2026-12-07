@@ -1,0 +1,5 @@
+idiom: lc-1913
+program: v := 5 6 2 7 4; s := s_ort v; ('* r_/ -2 t_ake s) - '* r_/ 2 t_ake s
+output:
+34
+type: Int

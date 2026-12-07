@@ -1,0 +1,5 @@
+idiom: lc-1480
+program: v := 1 2 3 4; '+ s_\ v
+output:
+1 3 6 10
+type: Int

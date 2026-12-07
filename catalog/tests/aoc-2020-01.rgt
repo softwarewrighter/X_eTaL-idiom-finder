@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run aoc-2020-01"
+exit_code = 0

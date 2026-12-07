@@ -1,0 +1,5 @@
+idiom: aoc-2022-06
+program: s := "abcabdefg"; w := (r_ange (t_ally s) - 3) '+ t_able o_ffsets 4; 3 + (1 '{ i -> 4 = t_ally u_nique i s_elect s } r_ank w) i_ndexOf 1
+output:
+6
+type: Int

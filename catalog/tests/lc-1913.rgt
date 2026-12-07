@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run lc-1913"
+exit_code = 0

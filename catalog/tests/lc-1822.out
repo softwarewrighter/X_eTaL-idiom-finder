@@ -1,0 +1,5 @@
+idiom: lc-1822
+program: v := -1 -2 -3 -4 3 2 1; '* r_/ (v > 0) - v < 0
+output:
+1
+type: Int

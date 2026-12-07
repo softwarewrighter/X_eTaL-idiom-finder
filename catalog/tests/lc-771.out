@@ -1,0 +1,5 @@
+idiom: lc-771
+program: j := "aA"; s := "aAAbbbb"; '+ r_/ s m_ember? j
+output:
+3
+type: Int

@@ -1,0 +1,5 @@
+idiom: lc-485
+program: b := 1 1 0 1 1 1 0 1; 'm_ax r_/ '{ x -> t_ally d_isclose x } e_ach (b = 1) p_artition b
+output:
+3
+type: Int

@@ -1,0 +1,5 @@
+idiom: lc-1365
+program: v := 8 1 2 2 3; '+ r_/ v '< t_able v
+output:
+4 0 1 1 3
+type: Int

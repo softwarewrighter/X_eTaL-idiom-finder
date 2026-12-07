@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run lc-485"
+exit_code = 0

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run lc-771"
+exit_code = 0

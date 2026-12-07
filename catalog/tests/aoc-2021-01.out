@@ -1,0 +1,5 @@
+idiom: aoc-2021-01
+program: v := 3 5 4 6 8 7 9 10; '+ r_/ 0 < -2 '- n_wise v
+output:
+5
+type: Int

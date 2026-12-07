@@ -1,0 +1,5 @@
+idiom: lc-1672
+program: m := 3 2 r_eshape 1 5 7 3 3 5; 'm_ax r_/ '+ r_/ o_\ m
+output:
+10
+type: Int

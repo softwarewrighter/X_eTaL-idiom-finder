@@ -1,0 +1,5 @@
+idiom: lc-1281
+program: d := 10 10 10 e_ncode 234; ('* r_/ d) - '+ r_/ d
+output:
+15
+type: Int

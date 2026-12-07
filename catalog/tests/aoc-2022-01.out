@@ -1,0 +1,5 @@
+idiom: aoc-2022-01
+program: v := 3 9 1 0 4 4 0 8 0 2 2 2; s := '{ x -> '+ r_/ d_isclose x } e_ach (v != 0) p_artition v; 'm_ax r_/ s
+output:
+13
+type: Int

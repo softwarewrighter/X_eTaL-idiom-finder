@@ -1,0 +1,5 @@
+idiom: aoc-2020-01
+program: v := 1500 979 366 520 675 1456; '* r_/ (v m_ember? 2020 - v) r_eplicate v
+output:
+780000
+type: Int
