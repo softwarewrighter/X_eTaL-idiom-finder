@@ -1,0 +1,1 @@
+22 classic array idioms added in X_eTaL, each verified and baselined; their 100 APL/J/BQN/ngn-k/Uiua cells run in their interpreters via compare-idioms' runtimes.sh, all agreeing. Catalog 102 idioms, 98 verified. Step 7 problem-idioms (LeetCode/AoC as code_report solves them) inserted next, at the user's request.

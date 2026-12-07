@@ -1,8 +1,9 @@
 number = 6
 slug = "array-idioms"
-status = "in-progress"
+status = "completed"
 description = "Saga 1 step 6 (inserted at the user's request, 2026-12-06): classic APL, APL2..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T17:51:27"
-commits = []
+completed_at = "2026-12-06T18:00:18"
+commits = ["0096c1c36481841d82459058b03092079afe648b"]
