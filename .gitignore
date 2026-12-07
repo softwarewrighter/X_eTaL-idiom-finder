@@ -31,3 +31,6 @@ __pycache__/
 
 # reg-rs: .rgt + .out/.err baselines are committed; .tdb* files are caches
 catalog/tests/*.tdb*
+
+# interpreter history files written when counterparts are run
+.apl.history

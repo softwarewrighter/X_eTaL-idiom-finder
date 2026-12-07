@@ -4,9 +4,9 @@
 ## scripts with xetal data --json. Checked by scripts/catalog.py (just test).
 
 ## The idioms, a key each, in alphabetical order of their names.
-idioms := "iota" "all" "lambda" "any" "arithmetic" "arithmetic-sequence" "binding" "call-function" "collapse-runs" "column-sums" "comment" "comparison" "compose" "conditional" "count" "count-occurrences" "count-vowels" "count-if" "define-function" "differences" "to-base" "drop" "drop-while" "each" "factorial" "filter" "head" "flatten" "frequencies" "identity-matrix" "index-of" "inner" "is-empty" "is-sorted" "join-text" "last" "left-fold" "lookup-default" "map" "mask-from-positions" "match" "matrix-product" "max" "median" "member" "min" "mode" "moving-sum" "mutation" "no-arguments" "from-base" "format" "outer" "palindrome" "partial-application" "pattern-matching" "index-of-max" "power" "primes" "print" "product" "ranks" "read-file" "read-line" "remove-blanks" "without" "leading-blanks" "repeat-value" "replicate-each" "reshape" "reverse" "right-fold" "rotate" "row-sums" "run-lengths" "running-max" "running-sum" "self" "several-cases" "shape" "sort" "sort-by-key" "sort-descending" "words" "sum" "digit-sum" "sum-of-squares" "swap" "take" "take-while" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "unique" "unique-mask" "use" "where" "write-file" "zip-with"
+idioms := "iota" "aoc-2020-01" "aoc-2021-01" "aoc-2021-01-windows" "aoc-2022-01" "aoc-2022-01-top3" "aoc-2022-06" "all" "lambda" "any" "arithmetic" "arithmetic-sequence" "binding" "call-function" "collapse-runs" "column-sums" "comment" "comparison" "compose" "conditional" "count" "count-occurrences" "count-vowels" "count-if" "define-function" "differences" "to-base" "drop" "drop-while" "each" "factorial" "filter" "head" "flatten" "frequencies" "identity-matrix" "index-of" "inner" "is-empty" "is-sorted" "join-text" "last" "lc-1281" "lc-1351" "lc-1365" "lc-1431" "lc-1470" "lc-1480" "lc-1512" "lc-1672" "lc-1822" "lc-1913" "lc-485" "lc-771" "left-fold" "lookup-default" "map" "mask-from-positions" "match" "matrix-product" "max" "median" "member" "min" "mode" "moving-sum" "mutation" "no-arguments" "from-base" "format" "outer" "palindrome" "partial-application" "pattern-matching" "index-of-max" "power" "primes" "print" "product" "ranks" "read-file" "read-line" "remove-blanks" "without" "leading-blanks" "repeat-value" "replicate-each" "reshape" "reverse" "right-fold" "rotate" "row-sums" "run-lengths" "running-max" "running-sum" "self" "several-cases" "shape" "sort" "sort-by-key" "sort-descending" "words" "sum" "digit-sum" "sum-of-squares" "swap" "take" "take-while" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "unique" "unique-mask" "use" "where" "write-file" "zip-with"
 ## The idioms' names, in the same order.
-idiomNames := "1 to n" "All" "Anonymous function" "Any" "Arithmetic" "Arithmetic sequence" "Binding" "Calling a function" "Collapse runs" "Column sums" "Comment" "Comparison" "Compose" "Conditional" "Count" "Count occurrences" "Count vowels" "Count what passes a test" "Defining a function" "Differences of neighbors" "Digits in a base" "Drop" "Drop while" "Each" "Factorial" "Filter" "First item" "Flatten" "Frequencies" "Identity matrix" "Index of" "Inner product" "Is it empty" "Is it sorted" "Joining text" "Last item" "Left fold" "Lookup with a default" "Map" "Mask from positions" "Match" "Matrix product" "Maximum" "Median" "Membership" "Minimum" "Mode" "Moving sum" "Mutation" "No arguments" "Number from digits" "Number to text" "Outer product" "Palindrome" "Partial application" "Pattern matching" "Position of the maximum" "Power (repeat)" "Primes by a divisor table" "Print" "Product" "Ranks" "Read a file" "Read a line" "Remove blanks" "Remove items" "Remove leading blanks" "Repeat a value" "Replicate each" "Reshape" "Reverse" "Right fold" "Rotate" "Row sums" "Run lengths" "Running maximum" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sort by a key" "Sort descending" "Split into words" "Sum" "Sum of digits" "Sum of squares" "Swap arguments" "Take" "Take while" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Unique items" "Unique mask" "Use a library" "Where" "Write a file" "Zip with"
+idiomNames := "1 to n" "Advent of Code 2020 day 1: two entries that sum to 2020" "Advent of Code 2021 day 1: count the increases" "Advent of Code 2021 day 1: increases of window sums" "Advent of Code 2022 day 1: the largest group sum" "Advent of Code 2022 day 1: the three largest group sums" "Advent of Code 2022 day 6: the first window of distinct characters" "All" "Anonymous function" "Any" "Arithmetic" "Arithmetic sequence" "Binding" "Calling a function" "Collapse runs" "Column sums" "Comment" "Comparison" "Compose" "Conditional" "Count" "Count occurrences" "Count vowels" "Count what passes a test" "Defining a function" "Differences of neighbors" "Digits in a base" "Drop" "Drop while" "Each" "Factorial" "Filter" "First item" "Flatten" "Frequencies" "Identity matrix" "Index of" "Inner product" "Is it empty" "Is it sorted" "Joining text" "Last item" "LeetCode 1281: Subtract the Product and Sum of Digits" "LeetCode 1351: Count Negative Numbers in a Sorted Matrix" "LeetCode 1365: How Many Numbers Are Smaller Than the Current Number" "LeetCode 1431: Kids With the Greatest Number of Candies" "LeetCode 1470: Shuffle the Array" "LeetCode 1480: Running Sum of 1d Array" "LeetCode 1512: Number of Good Pairs" "LeetCode 1672: Richest Customer Wealth" "LeetCode 1822: Sign of the Product of an Array" "LeetCode 1913: Maximum Product Difference Between Two Pairs" "LeetCode 485: Max Consecutive Ones" "LeetCode 771: Jewels and Stones" "Left fold" "Lookup with a default" "Map" "Mask from positions" "Match" "Matrix product" "Maximum" "Median" "Membership" "Minimum" "Mode" "Moving sum" "Mutation" "No arguments" "Number from digits" "Number to text" "Outer product" "Palindrome" "Partial application" "Pattern matching" "Position of the maximum" "Power (repeat)" "Primes by a divisor table" "Print" "Product" "Ranks" "Read a file" "Read a line" "Remove blanks" "Remove items" "Remove leading blanks" "Repeat a value" "Replicate each" "Reshape" "Reverse" "Right fold" "Rotate" "Row sums" "Run lengths" "Running maximum" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sort by a key" "Sort descending" "Split into words" "Sum" "Sum of digits" "Sum of squares" "Swap arguments" "Take" "Take while" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Unique items" "Unique mask" "Use a library" "Where" "Write a file" "Zip with"
 ## The languages counterparts are given in, a key each.
 languages := "bqn" "cpp" "apl2" "haskell" "j" "java" "javascript" "k" "python" "rust" "uiua"
 ## The languages' names, in the same order.
@@ -26,6 +26,147 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md and demos/rosetta/data.xtln (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2020-01", (
+    ("name", "Advent of Code 2020 day 1: two entries that sum to 2020"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report pair sum target complement membership product"
+    ),
+    (
+      "summary",
+      "The product of the two entries that sum to 2020: the entries whose complement is also an entry."
+    ),
+    ("input", "v := 1500 979 366 520 675 1456"),
+    ("xetal", "'* r_/ (v m_ember? 2020 - v) r_eplicate v"),
+    ("output", "780000"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2021-01", (
+    ("name", "Advent of Code 2021 day 1: count the increases"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report increases differences neighbors count"
+    ),
+    ("summary", "How many items are larger than the one before."),
+    ("input", "v := 3 5 4 6 8 7 9 10"),
+    ("xetal", "'+ r_/ 0 < -2 '- n_wise v"),
+    ("output", "5"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2021-01-windows", (
+    ("name", "Advent of Code 2021 day 1: increases of window sums"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report increases windows moving sum"
+    ),
+    (
+      "summary",
+      "How many sums of three neighbors are larger than the one before."
+    ),
+    ("input", "v := 3 5 4 6 8 7 9 10"),
+    ("xetal", "'+ r_/ 0 < -2 '- n_wise 3 '+ n_wise v"),
+    ("output", "5"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2022-01", (
+    ("name", "Advent of Code 2022 day 1: the largest group sum"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report groups partition blank separator sum maximum"
+    ),
+    (
+      "summary",
+      "The largest sum of the groups a separator (here 0, a blank line in the puzzle) divides the input into."
+    ),
+    ("input", "v := 3 9 1 0 4 4 0 8 0 2 2 2"),
+    (
+      "xetal",
+      "s := '{ x -> '+ r_/ d_isclose x } e_ach (v != 0) p_artition v; 'm_ax r_/ s"
+    ),
+    ("output", "13"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2022-01-top3", (
+    ("name", "Advent of Code 2022 day 1: the three largest group sums"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report groups partition top three sort sum"
+    ),
+    ("summary", "The sum of the three largest group sums."),
+    ("input", "v := 3 9 1 0 4 4 0 8 0 2 2 2"),
+    (
+      "xetal",
+      "s := '{ x -> '+ r_/ d_isclose x } e_ach (v != 0) p_artition v; '+ r_/ 3 t_ake r_ev s_ort s"
+    ),
+    ("output", "29"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("aoc-2022-06", (
+    (
+      "name",
+      "Advent of Code 2022 day 6: the first window of distinct characters"
+    ),
+    ("kind", "xtl"),
+    ("category", "text"),
+    (
+      "tags",
+      "advent of code aoc puzzle problem code_report windows distinct unique marker rank"
+    ),
+    (
+      "summary",
+      "Where the first four distinct characters in a row end: a table of window positions, each row tested at rank 1."
+    ),
+    (
+      "input",
+      "s := \"abcabdefg\"; w := (r_ange (t_ally s) - 3) '+ t_able o_ffsets 4"
+    ),
+    (
+      "xetal",
+      "3 + (1 '{ i -> 4 = t_ally u_nique i s_elect s } r_ank w) i_ndexOf 1"
+    ),
+    ("output", "6"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
     ),
     ("status", "verified")
   )),
@@ -621,6 +762,270 @@ entry := (
     (
       "source",
       "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1281", (
+    ("name", "LeetCode 1281: Subtract the Product and Sum of Digits"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report digits product sum encode"
+    ),
+    ("summary", "The product of a number's digits less their sum."),
+    ("input", "d := 10 10 10 e_ncode 234"),
+    ("xetal", "('* r_/ d) - '+ r_/ d"),
+    ("output", "15"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1351", (
+    ("name", "LeetCode 1351: Count Negative Numbers in a Sorted Matrix"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report count negative matrix ravel"
+    ),
+    (
+      "summary",
+      "How many items of a matrix are negative: the matrix raveled, tested, summed."
+    ),
+    ("input", "m := 3 3 r_eshape 4 3 -1 3 2 -1 1 -1 -2"),
+    ("xetal", "'+ r_/ r_avel m < 0"),
+    ("output", "4"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1365", (
+    (
+      "name",
+      "LeetCode 1365: How Many Numbers Are Smaller Than the Current Number"
+    ),
+    ("kind", "xtl"),
+    ("category", "comparing"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report count smaller less table rank"
+    ),
+    (
+      "summary",
+      "For each item, how many items are smaller: a less-than table summed down its columns."
+    ),
+    ("input", "v := 8 1 2 2 3"),
+    ("xetal", "'+ r_/ v '< t_able v"),
+    ("output", "4 0 1 1 3"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1431", (
+    ("name", "LeetCode 1431: Kids With the Greatest Number of Candies"),
+    ("kind", "xtl"),
+    ("category", "comparing"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report maximum compare each candies"
+    ),
+    (
+      "summary",
+      "Which items, given e more, would reach the maximum: one comparison against the maximum."
+    ),
+    ("input", "v := 2 3 5 1 3; e := 3"),
+    ("xetal", "(v + e) >= 'm_ax r_/ v"),
+    ("output", "1 1 1 0 1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1470", (
+    ("name", "LeetCode 1470: Shuffle the Array"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report interleave shuffle reshape transpose ravel"
+    ),
+    (
+      "summary",
+      "The two halves interleaved: reshaped to two rows, transposed, raveled."
+    ),
+    ("input", "v := 2 5 1 3 4 7; n := 3"),
+    ("xetal", "r_avel o_\\ (2 c_at n) r_eshape v"),
+    ("output", "2 3 5 4 1 7"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1480", (
+    ("name", "LeetCode 1480: Running Sum of 1d Array"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report running sum scan prefix"
+    ),
+    ("summary", "Each prefix's sum: one scan."),
+    ("input", "v := 1 2 3 4"),
+    ("xetal", "'+ s_\\ v"),
+    ("output", "1 3 6 10"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1512", (
+    ("name", "LeetCode 1512: Number of Good Pairs"),
+    ("kind", "xtl"),
+    ("category", "comparing"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report pairs equal table count"
+    ),
+    (
+      "summary",
+      "How many pairs of positions i < j hold equal items: the equality table's ones, less the diagonal, halved."
+    ),
+    ("input", "v := 1 2 3 1 1 3"),
+    ("xetal", "(('+ r_/ r_avel v '= t_able v) - t_ally v) d_iv 2"),
+    ("output", "4"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1672", (
+    ("name", "LeetCode 1672: Richest Customer Wealth"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report maximum row sums matrix"
+    ),
+    (
+      "summary",
+      "The largest row sum of a matrix (a row per customer, a column per bank)."
+    ),
+    ("input", "m := 3 2 r_eshape 1 5 7 3 3 5"),
+    ("xetal", "'m_ax r_/ '+ r_/ o_\\ m"),
+    ("output", "10"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1822", (
+    ("name", "LeetCode 1822: Sign of the Product of an Array"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "leetcode puzzle problem code_report sign signum product"),
+    (
+      "summary",
+      "The sign of the product, without the product: the product of the signs."
+    ),
+    ("input", "v := -1 -2 -3 -4 3 2 1"),
+    ("xetal", "'* r_/ (v > 0) - v < 0"),
+    ("output", "1"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-1913", (
+    (
+      "name",
+      "LeetCode 1913: Maximum Product Difference Between Two Pairs"
+    ),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report sort take product largest smallest"
+    ),
+    (
+      "summary",
+      "The product of the two largest items less the product of the two smallest."
+    ),
+    ("input", "v := 5 6 2 7 4; s := s_ort v"),
+    ("xetal", "('* r_/ -2 t_ake s) - '* r_/ 2 t_ake s"),
+    ("output", "34"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-485", (
+    ("name", "LeetCode 485: Max Consecutive Ones"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report consecutive ones runs partition longest"
+    ),
+    (
+      "summary",
+      "The longest run of ones: the ones partitioned into runs, each box opened and counted (e_ach gives a function each box as one item)."
+    ),
+    ("input", "b := 1 1 0 1 1 1 0 1"),
+    (
+      "xetal",
+      "'m_ax r_/ '{ x -> t_ally d_isclose x } e_ach (b = 1) p_artition b"
+    ),
+    ("output", "3"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
+    ),
+    ("status", "verified")
+  )),
+  ("lc-771", (
+    ("name", "LeetCode 771: Jewels and Stones"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    (
+      "tags",
+      "leetcode puzzle problem code_report count membership characters"
+    ),
+    (
+      "summary",
+      "How many characters of one text appear in another: the sum of a membership test."
+    ),
+    ("input", "j := \"aA\"; s := \"aAAbbbb\""),
+    ("xetal", "'+ r_/ s m_ember? j"),
+    ("output", "3"),
+    ("type", "Int"),
+    (
+      "source",
+      "A programming puzzle as array-language videos solve it (code_report, Conor Hoekstra, solves LeetCode and Advent of Code problems in APL, BQN and J); the X_eTaL and the counterparts written here, on a small invented input (never a puzzle's own input); the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions from 0 outside APL)"
     ),
     ("status", "verified")
   )),
@@ -1774,6 +2179,53 @@ counterparts := (
     ("rust", "for i in 1..=n"),
     ("uiua", "+1⇡n")
   )),
+  ("aoc-2020-01", (
+    ("bqn", "×´v/˜v∊2020-v"),
+    ("apl2", "×/(V∊2020-V)/V"),
+    ("j", "*/ v #~ v e. 2020 - v"),
+    ("k", "*/v@&|/v=/:2020-v"),
+    ("python", "math.prod(x for x in v if 2020 - x in v)")
+  )),
+  ("aoc-2021-01", (
+    ("bqn", "+´<´˘2↕v"),
+    ("apl2", "+/2</V"),
+    ("haskell", "length (filter id (zipWith (<) v (tail v)))"),
+    ("j", "+/ 2 </\\ v"),
+    ("k", "+/1_>':v"),
+    ("python", "sum(b > a for a, b in zip(v, v[1:]))")
+  )),
+  ("aoc-2021-01-windows", (
+    ("bqn", "+´<´˘2↕+´˘3↕v"),
+    ("apl2", "+/2</3+/V"),
+    ("j", "+/ 2 </\\ 3 +/\\ v"),
+    ("k", "+/1_>':+/'3':v")
+  )),
+  ("aoc-2022-01", (
+    ("bqn", "⌈´+´¨(+`0=v)⊔v"),
+    ("apl2", "⌈/+/¨(V≠0)⊂V"),
+    ("j", ">./ +/;._2 v , 0"),
+    ("k", "|/+/'(0,&0=v)_v"),
+    (
+      "python",
+      "max(sum(map(int, g.split())) for g in text.split('\\n\\n'))"
+    )
+  )),
+  ("aoc-2022-01-top3", (
+    ("bqn", "+´3↑∨+´¨(+`0=v)⊔v"),
+    ("apl2", "+/3↑S[⍒S←+/¨(V≠0)⊂V]"),
+    ("j", "+/ 3 {. \\:~ +/;._2 v , 0"),
+    ("k", "+/3#s@>s:+/'(0,&0=v)_v")
+  )),
+  ("aoc-2022-06", (
+    ("bqn", "4+⊑/4=≠∘⍷˘4↕s"),
+    ("apl2", "3+(4=∊{⍴∪⍵}¨4,/S)⍳1"),
+    ("j", "4 + 1 i.~ 4 = #@~.\"1 (4 ]\\ s)"),
+    ("k", "4+*&4=#'?'4':s"),
+    (
+      "python",
+      "next(i + 4 for i in range(len(s)) if len(set(s[i:i + 4])) == 4)"
+    )
+  )),
   ("all", (
     ("haskell", "all (> 0) v"),
     ("python", "all(x > 0 for x in v)"),
@@ -2048,6 +2500,107 @@ counterparts := (
     ("rust", "format!(\"{s}{t}\")")
   )),
   ("last", (("haskell", "last v"), ("python", "v[-1]"), ("rust", "v.last()"))),
+  ("lc-1281", (
+    ("bqn", "(×´-+´)10|⌊234÷10⋆2‿1‿0"),
+    ("apl2", "(×/10 10 10⊤234)-+/10 10 10⊤234"),
+    ("j", "(*/ - +/) 10 10 10 #: 234"),
+    ("k", "{(*/x)-+/x}@10 10 10\\234"),
+    ("python", "math.prod(d) - sum(d)")
+  )),
+  ("lc-1351", (
+    ("bqn", "+´⥊m<0"),
+    ("apl2", "+/,M<0"),
+    ("haskell", "length (filter (< 0) (concat m))"),
+    ("j", "+/ , m < 0"),
+    ("k", "+/,/m<0"),
+    ("python", "sum(x < 0 for r in m for x in r)")
+  )),
+  ("lc-1365", (
+    ("bqn", "+˝v<⌜v"),
+    ("apl2", "+⌿V∘.<V"),
+    ("haskell", "[length (filter (< x) v) | x <- v]"),
+    ("j", "+/ v </ v"),
+    ("k", "+/v</:\\:v"),
+    ("python", "[sum(y < x for y in v) for x in v]")
+  )),
+  ("lc-1431", (
+    ("bqn", "(v+e)≥⌈´v"),
+    ("apl2", "(V+E)≥⌈/V"),
+    ("haskell", "map (\\x -> x + e >= maximum v) v"),
+    ("j", "(v + e) >: >./ v"),
+    ("k", "~(v+e)<|/v"),
+    ("python", "[x + e >= max(v) for x in v]")
+  )),
+  ("lc-1470", (
+    ("bqn", "⥊⍉2‿n⥊v"),
+    ("apl2", ",⍉2 N⍴V"),
+    ("haskell", "concat (transpose [take n v, drop n v])"),
+    ("j", ", |: (2, n) $ v"),
+    ("k", ",/+(2,n)#v"),
+    ("python", "[x for p in zip(v[:n], v[n:]) for x in p]")
+  )),
+  ("lc-1480", (
+    ("bqn", "+`v"),
+    ("apl2", "+\\V"),
+    ("haskell", "scanl1 (+) v"),
+    ("j", "+/\\ v"),
+    ("k", "+\\v"),
+    ("python", "list(itertools.accumulate(v))"),
+    ("uiua", "\\+V")
+  )),
+  ("lc-1512", (
+    ("bqn", "2÷˜(+´⥊v=⌜v)-≠v"),
+    ("apl2", "((+/,V∘.=V)-⍴V)÷2"),
+    ("j", "-: (+/ , v =/ v) - # v"),
+    ("k", "-2!(+/,/v=/:v)-#v"),
+    (
+      "python",
+      "sum(c * (c - 1) // 2 for c in collections.Counter(v).values())"
+    )
+  )),
+  ("lc-1672", (
+    ("bqn", "⌈´+´˘m"),
+    ("apl2", "⌈/+/M"),
+    ("haskell", "maximum (map sum m)"),
+    ("j", ">./ +/\"1 m"),
+    ("k", "|/+/'m"),
+    ("python", "max(map(sum, m))")
+  )),
+  ("lc-1822", (
+    ("bqn", "×´×v"),
+    ("apl2", "×/×V"),
+    ("haskell", "product (map signum v)"),
+    ("j", "*/ * v"),
+    ("k", "*/(v>0)-v<0"),
+    ("python", "math.prod((x > 0) - (x < 0) for x in v)"),
+    ("uiua", "/×±V")
+  )),
+  ("lc-1913", (
+    ("bqn", "(×´¯2↑∧v)-×´2↑∧v"),
+    ("apl2", "(×/¯2↑V[⍋V])-×/2↑V[⍋V]"),
+    ("j", "(*/@(_2&{.) - */@(2&{.)) /:~ v"),
+    ("k", "(*/-2#s)-*/2#s:v@<v"),
+    ("python", "s[-1] * s[-2] - s[0] * s[1]")
+  )),
+  ("lc-485", (
+    ("bqn", "⌈´(⊢×+)`b"),
+    ("apl2", "⌈/≢¨B⊂B"),
+    (
+      "haskell",
+      "maximum (map length (filter ((== 1) . head) (group b)))"
+    ),
+    ("j", ">./ #;._2 b , 0"),
+    ("k", "|/{y*x+y}\\b"),
+    ("python", "max(len(r) for r in ''.join(map(str, b)).split('0'))")
+  )),
+  ("lc-771", (
+    ("bqn", "+´s∊j"),
+    ("apl2", "+/S∊J"),
+    ("haskell", "length (filter (`elem` j) s)"),
+    ("j", "+/ s e. j"),
+    ("k", "+/|/s=/:j"),
+    ("python", "sum(c in j for c in s)")
+  )),
   ("left-fold", (
     ("haskell", "foldl1 (-) v"),
     ("python", "functools.reduce(lambda acc, x: acc - x, v)"),

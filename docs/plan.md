@@ -63,6 +63,11 @@ already documents, every one run by the pinned X_eTaL.
 7. **problem-idioms.** (Inserted at the user's request.) Idioms from
    array-language solutions to LeetCode and Advent of Code problems, as
    code_report solves them; small invented inputs, never puzzle inputs.
+   Done: 18 (LeetCode 1480, 1672, 1431, 771, 485, 1512, 1351, 1822,
+   1281, 1470, 1365, 1913; Advent of Code 2020 day 1, 2021 day 1 and
+   its window sums, 2022 day 1 and its top three, 2022 day 6); their 74
+   APL, J, BQN, ngn/k and Uiua cells run and agreeing; 120 idioms, 116
+   verified.
 8. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
