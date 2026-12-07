@@ -41,6 +41,26 @@ idiom id:
 catalog:
     @bin/xetal data --json catalog/idioms.xtln
 
+# Build the live site into pages/ (committed; a push to main deploys it)
+pages:
+    scripts/build-pages.sh
+
+# pages/ is what a fresh build makes (in the gate)
+check-pages:
+    scripts/check-pages.sh
+
+# Serve pages/ at http://127.0.0.1:8493/ (this repository's port)
+serve port="8493":
+    cd pages && uv run --no-project python3 -m http.server {{port}} --bind 127.0.0.1
+
+# The published finder in headless Chrome: all its idioms show (after a deploy)
+check-live *url:
+    scripts/check-live.sh {{url}}
+
+# The README's screenshot (images/finder.png) from the live page
+screenshot *url:
+    scripts/screenshot.sh {{url}}
+
 # American spellings only: every tracked file we own, British forms flagged
 spelling:
     @scripts/check-spelling.py

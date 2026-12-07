@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>X_eTaL idiom finder</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f6f6f3;color:#222}
+header{padding:18px 24px;background:#1d2733;color:#fff}
+header h1{margin:0;font-size:20px} header p{margin:4px 0 0;opacity:.8;font-size:13px} header a,footer a{color:inherit}
+footer{padding:14px 24px 24px;color:#666;font-size:12px}
+#q{margin:14px 24px;width:calc(100% - 48px);max-width:640px;padding:9px 12px;font-size:16px;border:1px solid #bbb;border-radius:6px}
+#count{margin:0 24px 8px;color:#666;font-size:13px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;padding:0 24px 30px}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 14px}
+.card h2{margin:0;font-size:16px;display:flex;justify-content:space-between;gap:8px}
+.st{font-size:11px;font-weight:600;padding:2px 7px;border-radius:10px;white-space:nowrap}
+.verified{background:#dff3e3;color:#1c6b2e}.shown{background:#fff1d6;color:#8a5a00}.not-applicable{background:#f3dede;color:#8b2323}
+.sum{color:#555;margin:4px 0 8px;font-size:13px}
+pre{background:#1d2733;color:#e8e6d9;padding:8px 10px;border-radius:5px;margin:6px 0;white-space:pre-wrap;font-size:13px}
+.out{background:#eef1f4;color:#222}
+.meta{font-size:12px;color:#666} .reason{font-size:13px;color:#8b2323}
+details{margin-top:6px;font-size:13px} table{border-collapse:collapse;width:100%}
+td{border-top:1px solid #eee;padding:3px 4px;vertical-align:top} td:first-child{color:#666;white-space:nowrap;width:1%}
+td code{white-space:pre-wrap}
+</style></head><body>
+<header><h1>X_eTaL idiom finder</h1><p>Idioms in <a href="https://github.com/softwarewrighter/X_eTaL">X_eTaL</a>, the typed array language, beside APL, J, BQN, K, Uiua, Haskell, Rust and Python: 120 idioms, 116 run by the pinned X_eTaL with the output shown. Search by name, tag, or a phrase you know from another language. Try one in the <a href="https://softwarewrighter.github.io/X_eTaL/">X_eTaL playground</a>; <a href="https://github.com/softwarewrighter/X_eTaL-idiom-finder">source</a>.</p></header>
+<input id="q" placeholder="Search: sum, scan, foldl, iter().map, +/, filter ..." autofocus aria-label="Search idioms">
+<div id="count"></div><main id="cards"></main>
+<footer>Catalog: <a href="https://github.com/softwarewrighter/X_eTaL-idiom-finder/blob/main/catalog/idioms.xtln">catalog/idioms.xtln</a>. Outputs recorded by X_eTaL 915a075 with X_eTaL-libraries 1f4cb9d. Copyright (c) 2026 Michael A Wright, MIT License.</footer>
+<script>
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('catalog.json').then(r=>r.json()).then(d=>{
+  const langName=Object.fromEntries(d.languages.map((k,i)=>[k,d.languageNames[i]]));
+  const items=d.idioms.map(id=>{const f=d.entry[id],c=d.counterparts[id]||{};
+    const hay=[id,f.name,f.tags,f.summary,f.category,f.xetal||'',...Object.values(c)].join(' ').toLowerCase();
+    return {id,f,c,hay}});
+  const card=({id,f,c})=>{
+    const prog=f.input?f.input+'\n'+(f.xetal||''):(f.xetal||'');
+    const rows=d.languages.filter(k=>c[k]).map(k=>`<tr><td>${langName[k]}</td><td><code>${esc(c[k])}</code></td></tr>`).join('');
+    return `<div class="card"><h2>${esc(f.name)}<span class="st ${f.status}">${f.status}</span></h2>
+      <div class="sum">${esc(f.summary)}</div>
+      ${prog?`<pre>${esc(prog)}</pre>`:''}
+      ${f.output?`<pre class="out">${esc(f.output)}</pre>`:''}
+      ${f.reason?`<div class="reason">${esc(f.reason)}</div>`:''}
+      <div class="meta">${esc(f.category)}${f.type?' &middot; type '+esc(f.type):''} &middot; ${esc(id)}</div>
+      ${rows?`<details><summary>In other languages (${Object.keys(c).length})</summary><table>${rows}</table></details>`:''}</div>`};
+  const q=document.getElementById('q'),cards=document.getElementById('cards'),count=document.getElementById('count');
+  const show=()=>{const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const hits=items.filter(it=>t.every(w=>it.hay.includes(w)));
+    count.textContent=`${hits.length} of ${items.length} idioms`;cards.innerHTML=hits.map(card).join('')};
+  q.addEventListener('input',show);show();
+});
+</script></body></html>

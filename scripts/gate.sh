@@ -16,6 +16,7 @@ echo "ok: xetal $(cut -c1-7 XETAL_COMMIT), libraries $(cut -c1-7 LIBRARIES_COMMI
 [ "$("$root/scripts/xt" eval --ascii -e "'+ r_/ 1 2 3")" = 6 ] || { echo "FAIL: xetal does not evaluate"; exit 1; }
 echo "ok: xetal evaluates"
 "$root/scripts/test-catalog.sh"
+"$root/scripts/check-pages.sh"
 "$root/scripts/check-warnings.sh" >/dev/null || { "$root/scripts/check-warnings.sh"; exit 1; }
 echo "ok: no warnings"
 "$root/scripts/check-spelling.py" --self-test
