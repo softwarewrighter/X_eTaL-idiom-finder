@@ -1,8 +1,9 @@
 number = 8
 slug = "publish-now"
-status = "in-progress"
+status = "completed"
 description = "Saga 1 step 8 (the user, 2026-12-07: publish the current version ASAP, more l..."
 role = "production"
 context_files = []
 created_at = "2026-12-07T08:35:00"
-commits = []
+completed_at = "2026-12-07T08:40:13"
+commits = ["11f42030cc8c4b87e0547eacb0c39d28ab41e1b9"]

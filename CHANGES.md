@@ -12,6 +12,7 @@ of the pinned X_eTaL or X_eTaL-libraries.
 
 ## 2026-12-07
 
+- 08:40 `chore` Complete step 8 (publish-now); step 9 (site: running idioms in the browser) is next.
 - 08:39 `docs` README: the live finder's link and a screenshot (images/finder.png, taken by `just screenshot` from the live page) near the top; the build section says how the site is built and deployed. CLAUDE.md's step-end and commands, plan (step 8 publish-now).
 - 08:42 `fix` The 18 problem idioms' catalog entries, README and plan, which 9ba2cc1 missed (a `git rebase --autostash` restored the staged changes unstaged); main and the live page agree again. `.apl.history` ignored.
 - 08:38 `build` Publish the finder (Saga 1 step 8, the user's request: publish the current version as soon as possible): `static/index.html` (search, a card per idiom with its X_eTaL, recorded output, type, status and counterparts), `scripts/build-pages.sh` (`just pages`: pages/ with the counts and pins filled in, catalog.json through the .xtln reader), pages/ committed on main, `.github/workflows/pages.yml` (deploys pages/ on a push to main, as X_eTaL-extensions does; the user set Pages to deploy from Actions), `scripts/check-pages.sh` in the gate, `scripts/check-live.sh`, `scripts/screenshot.sh`, `just serve` on 8493. Deployed; the live page shows all 120 idioms.
