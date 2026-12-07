@@ -68,14 +68,25 @@ already documents, every one run by the pinned X_eTaL.
    its window sums, 2022 day 1 and its top three, 2022 day 6); their 74
    APL, J, BQN, ngn/k and Uiua cells run and agreeing; 120 idioms, 116
    verified.
-8. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
+8. **publish-now.** (The user: publish the current version as soon as
+   possible, more later.) Done: the catalog live as a static page
+   (static/index.html, search and cards), pages/ built by `just pages`
+   and committed on main, deployed by `.github/workflows/pages.yml`
+   (GitHub Pages set to deploy from Actions by the user); `just
+   check-pages` in the gate, `just check-live`, `just screenshot`; the
+   README's live link and screenshot near the top. Live at
+   https://softwarewrighter.github.io/X_eTaL-idiom-finder/.
+9. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
    `just pages`, `just serve` (port 8493), `just browser-check`, in the
    gate.
-9. **publish.** `just publish` (the `gh-pages` branch) and
-   `just check-live`; the README's live link; GitHub Pages enabled.
-10. **release.** README status, plan review, Saga 2's steps, archive.
+10. **publish.** The site deployed the way publish-now deploys
+   (`pages/` committed, the Actions workflow), `just check-live`, the
+   README's screenshot retaken.
+11. **release.** README status, plan review, Saga 2's steps, archive.
+   Also: a runner for the array-language counterparts in the gate (the
+   runtimes optional), as the cells were run by hand in steps 6 and 7.
 
 ## Later sagas (outline, not yet steps)
 

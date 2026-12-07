@@ -1,5 +1,15 @@
 # X_eTaL idiom finder
 
+<p align="center">
+  <b><a href="https://softwarewrighter.github.io/X_eTaL-idiom-finder/">The idiom finder, live</a></b>
+  -- search every idiom by name, tag, or a phrase you know from APL, J,
+  BQN, K, Haskell or Rust
+</p>
+
+<p align="center">
+  <a href="https://softwarewrighter.github.io/X_eTaL-idiom-finder/"><img src="images/finder.png" alt="The X_eTaL idiom finder: a search box above cards, each idiom's X_eTaL, its output and its counterparts" width="800"></a>
+</p>
+
 A web tool to discover idioms in
 [X_eTaL](https://github.com/softwarewrighter/X_eTaL), the eXperimental
 Extensible Typed Array Language, and run them: type a phrase you know
@@ -68,9 +78,11 @@ languages (APL, BQN, J, K, Uiua, Haskell, Rust, Python, JavaScript,
 Java, C++). 116 run with the pinned
 X_eTaL, their outputs and types checked; 3 are shown but not run
 (reading a file, reading a line, writing a file); 1 is not applicable
-(pattern matching), with the reason. No site yet: next is the first
-page of the finder, searching the catalog and running idioms in the
-browser.
+(pattern matching), with the reason. The finder is
+[live](https://softwarewrighter.github.io/X_eTaL-idiom-finder/): search
+the catalog and see each idiom's X_eTaL, its recorded output and its
+counterparts. Next: running and editing idioms in the browser
+(WebAssembly), so the page computes the outputs itself.
 
 ## Build
 
@@ -93,14 +105,18 @@ just gate            # the pre-commit gate: pins, catalog, warnings, spelling, m
 just warnings        # no build or clippy warning in any Cargo workspace
 ```
 
-To come with the site, as in the sibling repositories (a Rust/Yew app
-on WebAssembly):
+The site:
 
 ```bash
-just pages           # build the site into pages/
+just pages           # build the site into pages/ (committed; a push to main deploys it)
 just serve           # the finder at http://127.0.0.1:8493/ (this repository's port)
-just publish         # publish pages/ as the gh-pages branch
+just check-live      # the published finder shows every idiom (headless Chrome)
+just screenshot      # images/finder.png from the live page
 ```
+
+`pages/` is built locally and committed; a push to `main` that changes
+it runs `.github/workflows/pages.yml`, which deploys it to GitHub Pages
+(nothing is built on GitHub). The gate checks that `pages/` is current.
 
 Needs: Rust (cargo, the wasm32-unknown-unknown target),
 [trunk](https://trunkrs.dev), Google Chrome (the browser check),

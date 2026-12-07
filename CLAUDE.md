@@ -464,8 +464,9 @@ Read before working:
 4. `git fetch`, rebase onto `origin/main`, then a detailed commit to
    `main`, including `.agentrail/`.
 5. `agentrail complete`, commit the `.agentrail/` change it makes,
-   push, and `just publish` when the step changed what the site shows
-   (then `just check-live`).
+   and push; when the step changed what the site shows, `just pages`
+   and commit `pages/` first (the push deploys it through GitHub
+   Actions), then `gh run watch` and `just check-live`.
 6. Report: what was pushed, the next step(s), choices, blockers and
    questions.
 
@@ -490,7 +491,7 @@ just warnings             # no build or clippy warning
 just test                 # run and check every catalog entry
 just idiom ID             # one idiom: program, output, type
 just bless                # create or accept baselines (review the diff!)
-# once the site step lands:
-just pages / serve        # build the site into pages/ / serve it on 8493
-just publish              # pages/ as the gh-pages branch (then just check-live)
+just pages / serve        # build the site into pages/ (committed) / serve it on 8493
+just check-live           # after a push that changed pages/: the live page shows every idiom
+just screenshot           # images/finder.png for the README
 ```
