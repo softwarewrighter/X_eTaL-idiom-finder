@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run from-base"
+exit_code = 0

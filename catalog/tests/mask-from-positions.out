@@ -1,0 +1,5 @@
+idiom: mask-from-positions
+program: (r_ange 5) m_ember? 2 4
+output:
+0 1 0 1 0
+type: Bool

@@ -1,0 +1,5 @@
+idiom: count-vowels
+program: s := "programming"; '+ r_/ s m_ember? "aeiou"
+output:
+3
+type: Int

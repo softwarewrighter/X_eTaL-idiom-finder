@@ -48,15 +48,29 @@ already documents, every one run by the pinned X_eTaL.
    while); 80 idioms, 76 verified.
 6. **array-idioms.** (Inserted at the user's request.) Classic APL,
    APL2, BQN, J and K idioms X_eTaL says easily, every array-language
-   counterpart run in its own interpreter.
-7. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
+   counterpart run in its own interpreter. Done: 22 idioms (count
+   occurrences, unique mask, frequencies, position of the maximum, is it
+   sorted, factorial, primes by a divisor table, identity matrix, digits
+   in a base and back, moving sum, count vowels, remove blanks, remove
+   leading blanks, ranks, column and row sums, mask from positions, sum
+   of digits, run lengths, collapse runs, matrix product); their 100
+   APL, J, BQN, ngn/k and Uiua cells run in GNU APL, J, CBQN, ngn/k and
+   Uiua (through ../compare-idioms/scripts/runtimes.sh) on the X_eTaL
+   example's input, every one agreeing (positions from 0 outside APL);
+   102 idioms, 98 verified. The run was by hand: checking those cells
+   in the gate (a runner over the catalog, the runtimes optional) is a
+   later step.
+7. **problem-idioms.** (Inserted at the user's request.) Idioms from
+   array-language solutions to LeetCode and Advent of Code problems, as
+   code_report solves them; small invented inputs, never puzzle inputs.
+8. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
    `just pages`, `just serve` (port 8493), `just browser-check`, in the
    gate.
-8. **publish.** `just publish` (the `gh-pages` branch) and
+9. **publish.** `just publish` (the `gh-pages` branch) and
    `just check-live`; the README's live link; GitHub Pages enabled.
-9. **release.** README status, plan review, Saga 2's steps, archive.
+10. **release.** README status, plan review, Saga 2's steps, archive.
 
 ## Later sagas (outline, not yet steps)
 

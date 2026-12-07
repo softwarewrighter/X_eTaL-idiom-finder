@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run column-sums"
+exit_code = 0

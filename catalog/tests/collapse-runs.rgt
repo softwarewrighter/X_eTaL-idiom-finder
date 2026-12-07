@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run collapse-runs"
+exit_code = 0

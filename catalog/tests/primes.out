@@ -1,0 +1,5 @@
+idiom: primes
+program: n := 20; p := r_ange n; (2 = '+ r_/ 0 = p '{ a b -> b m_od a } t_able p) r_eplicate p
+output:
+2 3 5 7 11 13 17 19
+type: Int

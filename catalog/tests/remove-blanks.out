@@ -1,0 +1,5 @@
+idiom: remove-blanks
+program: s := "a b  c"; (s != f_irst " ") r_eplicate s
+output:
+abc
+type: Char

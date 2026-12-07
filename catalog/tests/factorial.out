@@ -1,0 +1,5 @@
+idiom: factorial
+program: n := 5; '* r_/ r_ange n
+output:
+120
+type: Int

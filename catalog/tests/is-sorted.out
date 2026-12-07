@@ -1,0 +1,5 @@
+idiom: is-sorted
+program: v := 3 1 4 1 5; v m_atch s_ort v
+output:
+0
+type: Bool

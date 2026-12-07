@@ -1,0 +1,8 @@
+number = 7
+slug = "problem-idioms"
+status = "pending"
+description = "Saga 1 step 7 (inserted at the user's request, 2026-12-06): idioms from array..."
+role = "production"
+context_files = []
+created_at = "2026-12-06T17:55:53"
+commits = []

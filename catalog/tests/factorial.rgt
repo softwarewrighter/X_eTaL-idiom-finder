@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run factorial"
+exit_code = 0

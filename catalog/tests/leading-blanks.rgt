@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run leading-blanks"
+exit_code = 0

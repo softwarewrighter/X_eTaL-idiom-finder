@@ -1,0 +1,5 @@
+idiom: from-base
+program: 2 d_ecode 1 1 0 1
+output:
+13
+type: Int

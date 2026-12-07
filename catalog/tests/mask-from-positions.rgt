@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run mask-from-positions"
+exit_code = 0

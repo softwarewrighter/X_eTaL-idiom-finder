@@ -1,0 +1,5 @@
+idiom: unique-mask
+program: v := 3 1 4 1 5; (v i_ndexOf v) = r_ange t_ally v
+output:
+1 1 1 0 1
+type: Bool

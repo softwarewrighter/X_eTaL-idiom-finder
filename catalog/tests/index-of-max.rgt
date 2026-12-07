@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run index-of-max"
+exit_code = 0

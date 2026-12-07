@@ -1,0 +1,5 @@
+idiom: leading-blanks
+program: s := "   hi there"; ('| s_\ s != f_irst " ") r_eplicate s
+output:
+hi there
+type: Char

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run ranks"
+exit_code = 0

@@ -1,0 +1,5 @@
+idiom: run-lengths
+program: v := 1 1 2 2 2 3 1 1; b := 1 c_at 0 != -2 '- n_wise v; -2 '- n_wise (w_here b) c_at 1 + t_ally v
+output:
+2 3 1 2
+type: Int

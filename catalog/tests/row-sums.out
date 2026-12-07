@@ -1,0 +1,5 @@
+idiom: row-sums
+program: m := 2 3 r_eshape 1 2 3 4 5 6; '+ r_/ o_\ m
+output:
+6 15
+type: Int

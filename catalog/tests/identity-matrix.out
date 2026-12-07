@@ -1,0 +1,7 @@
+idiom: identity-matrix
+program: n := 3; (r_ange n) '= t_able r_ange n
+output:
+1 0 0
+0 1 0
+0 0 1
+type: Bool

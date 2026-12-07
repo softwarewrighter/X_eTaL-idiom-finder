@@ -1,0 +1,5 @@
+idiom: column-sums
+program: m := 2 3 r_eshape 1 2 3 4 5 6; '+ r_/ m
+output:
+5 7 9
+type: Int

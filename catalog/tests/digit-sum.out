@@ -1,0 +1,5 @@
+idiom: digit-sum
+program: '+ r_/ 10 10 10 e_ncode 472
+output:
+13
+type: Int

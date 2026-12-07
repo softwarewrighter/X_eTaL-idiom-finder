@@ -1,0 +1,5 @@
+idiom: to-base
+program: 2 2 2 2 e_ncode 13
+output:
+1 1 0 1
+type: Int

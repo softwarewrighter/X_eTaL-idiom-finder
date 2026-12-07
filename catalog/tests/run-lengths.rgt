@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run run-lengths"
+exit_code = 0

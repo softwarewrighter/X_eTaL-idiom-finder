@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run unique-mask"
+exit_code = 0

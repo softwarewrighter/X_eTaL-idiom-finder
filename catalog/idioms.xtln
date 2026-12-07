@@ -4,9 +4,9 @@
 ## scripts with xetal data --json. Checked by scripts/catalog.py (just test).
 
 ## The idioms, a key each, in alphabetical order of their names.
-idioms := "iota" "all" "lambda" "any" "arithmetic" "arithmetic-sequence" "binding" "call-function" "comment" "comparison" "compose" "conditional" "count" "count-if" "define-function" "differences" "drop" "drop-while" "each" "filter" "head" "flatten" "index-of" "inner" "is-empty" "join-text" "last" "left-fold" "lookup-default" "map" "match" "max" "median" "member" "min" "mode" "mutation" "no-arguments" "format" "outer" "palindrome" "partial-application" "pattern-matching" "power" "print" "product" "read-file" "read-line" "without" "repeat-value" "replicate-each" "reshape" "reverse" "right-fold" "rotate" "running-max" "running-sum" "self" "several-cases" "shape" "sort" "sort-by-key" "sort-descending" "words" "sum" "sum-of-squares" "swap" "take" "take-while" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "unique" "use" "where" "write-file" "zip-with"
+idioms := "iota" "all" "lambda" "any" "arithmetic" "arithmetic-sequence" "binding" "call-function" "collapse-runs" "column-sums" "comment" "comparison" "compose" "conditional" "count" "count-occurrences" "count-vowels" "count-if" "define-function" "differences" "to-base" "drop" "drop-while" "each" "factorial" "filter" "head" "flatten" "frequencies" "identity-matrix" "index-of" "inner" "is-empty" "is-sorted" "join-text" "last" "left-fold" "lookup-default" "map" "mask-from-positions" "match" "matrix-product" "max" "median" "member" "min" "mode" "moving-sum" "mutation" "no-arguments" "from-base" "format" "outer" "palindrome" "partial-application" "pattern-matching" "index-of-max" "power" "primes" "print" "product" "ranks" "read-file" "read-line" "remove-blanks" "without" "leading-blanks" "repeat-value" "replicate-each" "reshape" "reverse" "right-fold" "rotate" "row-sums" "run-lengths" "running-max" "running-sum" "self" "several-cases" "shape" "sort" "sort-by-key" "sort-descending" "words" "sum" "digit-sum" "sum-of-squares" "swap" "take" "take-while" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "unique" "unique-mask" "use" "where" "write-file" "zip-with"
 ## The idioms' names, in the same order.
-idiomNames := "1 to n" "All" "Anonymous function" "Any" "Arithmetic" "Arithmetic sequence" "Binding" "Calling a function" "Comment" "Comparison" "Compose" "Conditional" "Count" "Count what passes a test" "Defining a function" "Differences of neighbors" "Drop" "Drop while" "Each" "Filter" "First item" "Flatten" "Index of" "Inner product" "Is it empty" "Joining text" "Last item" "Left fold" "Lookup with a default" "Map" "Match" "Maximum" "Median" "Membership" "Minimum" "Mode" "Mutation" "No arguments" "Number to text" "Outer product" "Palindrome" "Partial application" "Pattern matching" "Power (repeat)" "Print" "Product" "Read a file" "Read a line" "Remove items" "Repeat a value" "Replicate each" "Reshape" "Reverse" "Right fold" "Rotate" "Running maximum" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sort by a key" "Sort descending" "Split into words" "Sum" "Sum of squares" "Swap arguments" "Take" "Take while" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Unique items" "Use a library" "Where" "Write a file" "Zip with"
+idiomNames := "1 to n" "All" "Anonymous function" "Any" "Arithmetic" "Arithmetic sequence" "Binding" "Calling a function" "Collapse runs" "Column sums" "Comment" "Comparison" "Compose" "Conditional" "Count" "Count occurrences" "Count vowels" "Count what passes a test" "Defining a function" "Differences of neighbors" "Digits in a base" "Drop" "Drop while" "Each" "Factorial" "Filter" "First item" "Flatten" "Frequencies" "Identity matrix" "Index of" "Inner product" "Is it empty" "Is it sorted" "Joining text" "Last item" "Left fold" "Lookup with a default" "Map" "Mask from positions" "Match" "Matrix product" "Maximum" "Median" "Membership" "Minimum" "Mode" "Moving sum" "Mutation" "No arguments" "Number from digits" "Number to text" "Outer product" "Palindrome" "Partial application" "Pattern matching" "Position of the maximum" "Power (repeat)" "Primes by a divisor table" "Print" "Product" "Ranks" "Read a file" "Read a line" "Remove blanks" "Remove items" "Remove leading blanks" "Repeat a value" "Replicate each" "Reshape" "Reverse" "Right fold" "Rotate" "Row sums" "Run lengths" "Running maximum" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sort by a key" "Sort descending" "Split into words" "Sum" "Sum of digits" "Sum of squares" "Swap arguments" "Take" "Take while" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Unique items" "Unique mask" "Use a library" "Where" "Write a file" "Zip with"
 ## The languages counterparts are given in, a key each.
 languages := "bqn" "cpp" "apl2" "haskell" "j" "java" "javascript" "k" "python" "rust" "uiua"
 ## The languages' names, in the same order.
@@ -150,6 +150,41 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("collapse-runs", (
+    ("name", "Collapse runs"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "collapse runs deduplicate consecutive group squeeze apl"),
+    ("summary", "One item for each run of equal neighbors."),
+    ("input", "v := 1 1 2 2 2 3 1 1"),
+    ("xetal", "(1 c_at 0 != -2 '- n_wise v) r_eplicate v"),
+    ("output", "1 2 3 1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
+  ("column-sums", (
+    ("name", "Column sums"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "column sums matrix reduce first axis apl"),
+    (
+      "summary",
+      "The sum of each column: reduction runs along the first axis."
+    ),
+    ("input", "m := 2 3 r_eshape 1 2 3 4 5 6"),
+    ("xetal", "'+ r_/ m"),
+    ("output", "5 7 9"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("comment", (
     ("name", "Comment"),
     ("kind", "xtl"),
@@ -228,6 +263,44 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("count-occurrences", (
+    ("name", "Count occurrences"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "count occurrences how many times equal sum apl"),
+    (
+      "summary",
+      "How many times an item occurs: the sum of an equality test."
+    ),
+    ("input", "x := 1; v := 3 1 4 1 5"),
+    ("xetal", "'+ r_/ x = v"),
+    ("output", "2"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
+  ("count-vowels", (
+    ("name", "Count vowels"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    ("tags", "count vowels membership set characters apl"),
+    (
+      "summary",
+      "How many characters belong to a set: the sum of a membership test."
+    ),
+    ("input", "s := \"programming\""),
+    ("xetal", "'+ r_/ s m_ember? \"aeiou\""),
+    ("output", "3"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("count-if", (
     ("name", "Count what passes a test"),
     ("kind", "xtl"),
@@ -278,6 +351,21 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("to-base", (
+    ("name", "Digits in a base"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "encode base binary digits represent antibase apl"),
+    ("summary", "A number's digits in a base, as many as asked for."),
+    ("xetal", "2 2 2 2 e_ncode 13"),
+    ("output", "1 1 0 1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("drop", (
     ("name", "Drop"),
     ("kind", "xtl"),
@@ -323,6 +411,22 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("factorial", (
+    ("name", "Factorial"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "factorial product range apl"),
+    ("summary", "The product of the integers from 1 to n."),
+    ("input", "n := 5"),
+    ("xetal", "'* r_/ r_ange n"),
+    ("output", "120"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -377,6 +481,44 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("frequencies", (
+    ("name", "Frequencies"),
+    ("kind", "xtl"),
+    ("category", "statistics"),
+    ("tags", "frequencies counts histogram tally group key apl"),
+    (
+      "summary",
+      "How often each distinct item occurs, in order of first appearance: an equality table summed."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'+ r_/ v '= t_able u_nique v"),
+    ("output", "1 2 1 1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
+  ("identity-matrix", (
+    ("name", "Identity matrix"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "identity matrix unit diagonal outer equal apl"),
+    (
+      "summary",
+      "Ones on the diagonal: an equality table of 1 to n with itself."
+    ),
+    ("input", "n := 3"),
+    ("xetal", "(r_ange n) '= t_able r_ange n"),
+    ("output", "1 0 0\n0 1 0\n0 0 1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("index-of", (
     ("name", "Index of"),
     ("kind", "xtl"),
@@ -428,6 +570,25 @@ entry := (
     (
       "source",
       "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("is-sorted", (
+    ("name", "Is it sorted"),
+    ("kind", "xtl"),
+    ("category", "comparing"),
+    ("tags", "sorted ascending order check monotonic apl"),
+    (
+      "summary",
+      "Whether a vector is in ascending order: it matches its own sort."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "v m_atch s_ort v"),
+    ("output", "0"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -517,6 +678,21 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("mask-from-positions", (
+    ("name", "Mask from positions"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "mask indicator boolean positions membership one-hot apl"),
+    ("summary", "A Boolean vector with ones at given positions."),
+    ("xetal", "(r_ange 5) m_ember? 2 4"),
+    ("output", "0 1 0 1 0"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("match", (
     ("name", "Match"),
     ("kind", "xtl"),
@@ -530,6 +706,25 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("matrix-product", (
+    ("name", "Matrix product"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "matrix product multiply inner product linear algebra apl"),
+    (
+      "summary",
+      "The matrix product: the inner product of sum and times, on matrices."
+    ),
+    ("input", "a := 2 2 r_eshape 1 2 3 4; b := 2 2 r_eshape 5 6 7 8"),
+    ("xetal", "a '+ '* i_nner b"),
+    ("output", "19 22\n43 50"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -631,6 +826,22 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("moving-sum", (
+    ("name", "Moving sum"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "moving sum window sliding n-wise reduction rolling apl"),
+    ("summary", "The sum of every window of three neighbors."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "3 '+ n_wise v"),
+    ("output", "8 6 10"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("mutation", (
     ("name", "Mutation"),
     ("kind", "xtl"),
@@ -659,6 +870,21 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("from-base", (
+    ("name", "Number from digits"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "decode base binary digits value polynomial apl"),
+    ("summary", "The number that digits in a base stand for."),
+    ("xetal", "2 d_ecode 1 1 0 1"),
+    ("output", "13"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -748,6 +974,22 @@ entry := (
       "X_eTaL's data is scalars, arrays and tuples, with no records or sum types to match on; guards on values take its place (Conditional, Several cases), and a tuple is taken apart by a lambda's parameters (Three or more arguments)"
     )
   )),
+  ("index-of-max", (
+    ("name", "Position of the maximum"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "argmax position index maximum largest where apl"),
+    ("summary", "Where the largest item first occurs, counting from 1."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "v i_ndexOf 'm_ax r_/ v"),
+    ("output", "5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("power", (
     ("name", "Power (repeat)"),
     ("kind", "xtl"),
@@ -761,6 +1003,28 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("primes", (
+    ("name", "Primes by a divisor table"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "primes sieve divisors residue table outer apl"),
+    (
+      "summary",
+      "The primes up to n: the numbers with exactly two divisors, counted in a table of residues."
+    ),
+    ("input", "n := 20; p := r_ange n"),
+    (
+      "xetal",
+      "(2 = '+ r_/ 0 = p '{ a b -> b m_od a } t_able p) r_eplicate p"
+    ),
+    ("output", "2 3 5 7 11 13 17 19"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -799,6 +1063,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("ranks", (
+    ("name", "Ranks"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "rank ranking grade of grade order position apl"),
+    (
+      "summary",
+      "Each item's place in sorted order: the grade of the grade."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "g_rade g_rade v"),
+    ("output", "3 1 4 2 5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("read-file", (
     ("name", "Read a file"),
     ("kind", "xtl"),
@@ -828,6 +1111,25 @@ entry := (
     ("status", "shown"),
     ("reason", "reads standard input")
   )),
+  ("remove-blanks", (
+    ("name", "Remove blanks"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    ("tags", "remove blanks spaces compress strip apl"),
+    (
+      "summary",
+      "A text without its spaces: the non-blank characters kept."
+    ),
+    ("input", "s := \"a b  c\""),
+    ("xetal", "(s != f_irst \" \") r_eplicate s"),
+    ("output", "abc"),
+    ("type", "Char"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("without", (
     ("name", "Remove items"),
     ("kind", "xtl"),
@@ -844,6 +1146,25 @@ entry := (
     (
       "source",
       "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("leading-blanks", (
+    ("name", "Remove leading blanks"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    ("tags", "leading blanks trim left strip or scan apl"),
+    (
+      "summary",
+      "A text without its leading spaces: an or-scan marks everything from the first non-blank on."
+    ),
+    ("input", "s := \"   hi there\""),
+    ("xetal", "('| s_\\ s != f_irst \" \") r_eplicate s"),
+    ("output", "hi there"),
+    ("type", "Char"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -942,6 +1263,47 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("row-sums", (
+    ("name", "Row sums"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "row sums matrix reduce last axis transpose apl"),
+    (
+      "summary",
+      "The sum of each row: the columns' reduction of the transpose."
+    ),
+    ("input", "m := 2 3 r_eshape 1 2 3 4 5 6"),
+    ("xetal", "'+ r_/ o_\\ m"),
+    ("output", "6 15"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
+  ("run-lengths", (
+    ("name", "Run lengths"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "run length encoding runs groups consecutive apl"),
+    (
+      "summary",
+      "The length of each run of equal neighbors: the differences between the runs' starts."
+    ),
+    ("input", "v := 1 1 2 2 2 3 1 1"),
+    (
+      "xetal",
+      "b := 1 c_at 0 != -2 '- n_wise v; -2 '- n_wise (w_here b) c_at 1 + t_ally v"
+    ),
+    ("output", "2 3 1 2"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -1107,6 +1469,21 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md and demos/rosetta/data.xtln (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("digit-sum", (
+    ("name", "Sum of digits"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "sum digits decimal encode apl"),
+    ("summary", "The sum of a number's decimal digits."),
+    ("xetal", "'+ r_/ 10 10 10 e_ncode 472"),
+    ("output", "13"),
+    ("type", "Int"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
     ),
     ("status", "verified")
   )),
@@ -1294,6 +1671,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("unique-mask", (
+    ("name", "Unique mask"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "unique mask nub sieve first occurrence duplicates apl"),
+    (
+      "summary",
+      "Which items are the first of their value: an item is first where its index of first occurrence is its own position."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "(v i_ndexOf v) = r_ange t_ally v"),
+    ("output", "1 1 1 0 1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Classic array idioms (the FinnAPL idiom library, IBM's APL2 idioms, J phrases, BQNcrate, the K idioms), written here in X_eTaL; the APL, J, BQN, ngn/k and Uiua cells were run in GNU APL, J, CBQN, ngn/k and Uiua on the same input (positions count from 0 in J, BQN, ngn/k and Uiua)"
+    ),
+    ("status", "verified")
+  )),
   ("use", (
     ("name", "Use a library"),
     ("kind", "xtl"),
@@ -1430,6 +1826,23 @@ counterparts := (
     ("python", "sq(5)"),
     ("rust", "sq(5)")
   )),
+  ("collapse-runs", (
+    ("bqn", "(»⊸≠v)/v"),
+    ("apl2", "(1,(1↓V)≠¯1↓V)/V"),
+    ("haskell", "map head (group v)"),
+    ("j", "(1, 2 ~:/\\ v) # v"),
+    ("k", "v@&1,1_~=':v"),
+    ("python", "[k for k, _ in itertools.groupby(v)]")
+  )),
+  ("column-sums", (
+    ("bqn", "+˝m"),
+    ("apl2", "+⌿M"),
+    ("haskell", "map sum (transpose m)"),
+    ("j", "+/ m"),
+    ("k", "+/m"),
+    ("python", "[sum(c) for c in zip(*m)]"),
+    ("uiua", "/+M")
+  )),
   ("comment", (
     ("cpp", "// note"),
     ("haskell", "1 + 1 -- note"),
@@ -1485,6 +1898,24 @@ counterparts := (
     ("rust", "xs.len()"),
     ("uiua", "⧻v")
   )),
+  ("count-occurrences", (
+    ("bqn", "+´x=v"),
+    ("apl2", "+/X=V"),
+    ("haskell", "length (filter (== x) v)"),
+    ("j", "+/ x = v"),
+    ("k", "+/x=v"),
+    ("python", "v.count(x)"),
+    ("rust", "v.iter().filter(|&&y| y == x).count()"),
+    ("uiua", "/+=X V")
+  )),
+  ("count-vowels", (
+    ("bqn", "+´s∊\"aeiou\""),
+    ("apl2", "+/S∊'aeiou'"),
+    ("haskell", "length (filter (`elem` \"aeiou\") s)"),
+    ("j", "+/ s e. 'aeiou'"),
+    ("k", "+/|/s=/:\"aeiou\""),
+    ("python", "sum(c in 'aeiou' for c in s)")
+  )),
   ("count-if", (
     ("haskell", "length (filter (> 2) v)"),
     ("python", "sum(1 for x in v if x > 2)"),
@@ -1509,6 +1940,14 @@ counterparts := (
     ("python", "[b - a for a, b in zip(xs, xs[1:])]"),
     ("rust", "xs.windows(2).map(|w| w[1] - w[0])")
   )),
+  ("to-base", (
+    ("bqn", "2|⌊13÷2⋆⌽↕4"),
+    ("apl2", "2 2 2 2⊤13"),
+    ("j", "2 2 2 2 #: 13"),
+    ("k", "2\\13"),
+    ("python", "[int(b) for b in format(13, '04b')]"),
+    ("uiua", "⇌⋯13")
+  )),
   ("drop", (
     ("haskell", "drop 2 v"),
     ("python", "v[2:]"),
@@ -1529,6 +1968,16 @@ counterparts := (
     ("rust", "v.iter().map(f)"),
     ("uiua", "≡F v")
   )),
+  ("factorial", (
+    ("bqn", "×´1+↕n"),
+    ("apl2", "×/⍳N"),
+    ("haskell", "product [1 .. n]"),
+    ("j", "*/ >: i. n"),
+    ("k", "*/1+!n"),
+    ("python", "math.factorial(n)"),
+    ("rust", "(1..=n).product::<u64>()"),
+    ("uiua", "/×+1⇡N")
+  )),
   ("filter", (
     ("cpp", "xs | std::views::filter(even)"),
     ("haskell", "filter even xs"),
@@ -1542,6 +1991,23 @@ counterparts := (
     ("haskell", "concat (words s)"),
     ("python", "\"\".join(s.split())"),
     ("rust", "s.split_whitespace().collect::<String>()")
+  )),
+  ("frequencies", (
+    ("bqn", "/⁼⊐v"),
+    ("apl2", "+/(∪V)∘.=V"),
+    ("haskell", "map length (group (sort v))"),
+    ("j", "#/.~ v"),
+    ("k", "#'=v"),
+    ("python", "list(collections.Counter(v).values())"),
+    ("uiua", "°⊚⊛V")
+  )),
+  ("identity-matrix", (
+    ("bqn", "=⌜˜↕n"),
+    ("apl2", "(⍳N)∘.=⍳N"),
+    ("j", "=/~ i. n"),
+    ("k", "=n"),
+    ("python", "[[int(i == j) for j in range(n)] for i in range(n)]"),
+    ("uiua", "˙⊞=⇡N")
   )),
   ("index-of", (
     ("bqn", "v⊐x"),
@@ -1564,6 +2030,15 @@ counterparts := (
     ("uiua", "/+×a b (the dot product of two vectors)")
   )),
   ("is-empty", (("haskell", "null v"), ("python", "not v"), ("rust", "v.is_empty()"))),
+  ("is-sorted", (
+    ("bqn", "v≡∧v"),
+    ("apl2", "V≡V[⍋V]"),
+    ("haskell", "v == sort v"),
+    ("j", "(-: /:~) v"),
+    ("k", "v~v@<v"),
+    ("python", "v == sorted(v)"),
+    ("rust", "v.is_sorted()")
+  )),
   ("join-text", (
     ("cpp", "s + t"),
     ("haskell", "s ++ t"),
@@ -1591,6 +2066,13 @@ counterparts := (
     ("python", "[x * 2 for x in xs]"),
     ("rust", "xs.iter().map(|x| x * 2)")
   )),
+  ("mask-from-positions", (
+    ("bqn", "(1+↕5)∊2‿4"),
+    ("apl2", "(⍳5)∊2 4"),
+    ("j", "(>: i. 5) e. 2 4"),
+    ("k", "|/(1+!5)=/:2 4"),
+    ("python", "[int(i in (2, 4)) for i in range(1, 6)]")
+  )),
   ("match", (
     ("bqn", "a≡b"),
     ("apl2", "A≡B"),
@@ -1600,6 +2082,14 @@ counterparts := (
     ("python", "a == b"),
     ("rust", "a == b"),
     ("uiua", "≍a b")
+  )),
+  ("matrix-product", (
+    ("bqn", "a +˝∘×⎉1‿∞ b"),
+    ("apl2", "A+.×B"),
+    ("haskell", "[[sum (zipWith (*) r c) | c <- transpose b] | r <- a]"),
+    ("j", "a +/ .* b"),
+    ("k", "a(+/*)\\:b"),
+    ("python", "numpy.array(a) @ numpy.array(b)")
   )),
   ("max", (
     ("bqn", "⌈´v"),
@@ -1659,6 +2149,15 @@ counterparts := (
       "{ let mut c = HashMap::new(); for x in &v { *c.entry(x).or_insert(0) += 1; } c.into_iter().max_by_key(|&(_, n)| n).map(|(x, _)| *x) }"
     )
   )),
+  ("moving-sum", (
+    ("bqn", "+´˘3↕v"),
+    ("apl2", "3+/V"),
+    ("j", "3 +/\\ v"),
+    ("k", "+/'3':v"),
+    ("python", "[sum(v[i:i + 3]) for i in range(len(v) - 2)]"),
+    ("rust", "v.windows(3).map(|w| w.iter().sum::<i64>())"),
+    ("uiua", "≡/+◫3V")
+  )),
   ("mutation", (
     ("cpp", "x += 1;"),
     ("haskell", "modifyIORef x (+ 1)"),
@@ -1674,6 +2173,15 @@ counterparts := (
     ("javascript", "const answer = () => 42; answer()"),
     ("python", "answer = lambda: 42; answer()"),
     ("rust", "fn answer() -> i32 { 42 } then answer()")
+  )),
+  ("from-base", (
+    ("bqn", "+⟜(2⊸×)´⌽1‿1‿0‿1"),
+    ("apl2", "2⊥1 1 0 1"),
+    ("haskell", "foldl (\\acc d -> 2 * acc + d) 0 [1, 1, 0, 1]"),
+    ("j", "#. 1 1 0 1"),
+    ("k", "2/1 1 0 1"),
+    ("python", "int('1101', 2)"),
+    ("uiua", "°⋯⇌[1 1 0 1]")
   )),
   ("format", (
     ("bqn", "•Fmt v"),
@@ -1719,6 +2227,15 @@ counterparts := (
     ("python", "match p:\n case Point(x=0): ..."),
     ("rust", "match p { Point { x: 0, .. } => ... }")
   )),
+  ("index-of-max", (
+    ("bqn", "⊑⍒v"),
+    ("apl2", "V⍳⌈/V"),
+    ("haskell", "elemIndex (maximum v) v"),
+    ("j", "(i. >./) v"),
+    ("k", "*>v"),
+    ("python", "v.index(max(v))"),
+    ("uiua", "⊢⍖V")
+  )),
   ("power", (
     ("bqn", "F⍟3 x"),
     ("apl2", "not directly expressible"),
@@ -1728,6 +2245,16 @@ counterparts := (
     ("python", "functools.reduce(lambda acc, _: f(acc), range(3), x)"),
     ("rust", "(0..3).fold(x, |acc, _| f(acc))"),
     ("uiua", "⍥F 3 x")
+  )),
+  ("primes", (
+    ("bqn", "(2=+˝0=p|⌜p)/p"),
+    ("apl2", "(2=+⌿0=P∘.|P)/P"),
+    (
+      "haskell",
+      "[k | k <- [1 .. n], length [d | d <- [1 .. k], k `mod` d == 0] == 2]"
+    ),
+    ("j", "(2 = +/ 0 = p |/ p) # p"),
+    ("k", "p@&2=+/0=p!/:\\:p")
   )),
   ("print", (
     ("bqn", "•Show v"),
@@ -1746,6 +2273,13 @@ counterparts := (
     ("haskell", "product v"),
     ("python", "math.prod(v)"),
     ("rust", "v.iter().product::<i64>()")
+  )),
+  ("ranks", (
+    ("bqn", "⍋⍋v"),
+    ("apl2", "⍋⍋V"),
+    ("j", "/:/: v"),
+    ("k", "<<v"),
+    ("uiua", "⍏⍏V")
   )),
   ("read-file", (
     ("bqn", "•FChars f"),
@@ -1773,10 +2307,26 @@ counterparts := (
     ("rust", "io::stdin().read_line(&mut s)"),
     ("uiua", "&sc")
   )),
+  ("remove-blanks", (
+    ("bqn", "(' '≠s)/s"),
+    ("apl2", "(S≠' ')/S"),
+    ("haskell", "filter (/= ' ') s"),
+    ("j", "s -. ' '"),
+    ("k", "s^\" \""),
+    ("python", "s.replace(' ', '')")
+  )),
   ("without", (
     ("haskell", "filter (`notElem` w) v"),
     ("python", "[x for x in v if x not in w]"),
     ("rust", "v.iter().filter(|&&x| !w.contains(&x))")
+  )),
+  ("leading-blanks", (
+    ("bqn", "(∨`' '≠s)/s"),
+    ("apl2", "(∨\\S≠' ')/S"),
+    ("haskell", "dropWhile (== ' ') s"),
+    ("j", "(+./\\ s ~: ' ') # s"),
+    ("k", "s@&|\\~s=\" \""),
+    ("python", "s.lstrip(' ')")
   )),
   ("repeat-value", (
     ("haskell", "replicate 3 7"),
@@ -1825,6 +2375,23 @@ counterparts := (
     ("python", "v[1:] + v[:1]"),
     ("rust", "v.rotate_left(1)"),
     ("uiua", "↻1 v")
+  )),
+  ("row-sums", (
+    ("bqn", "+´˘m"),
+    ("apl2", "+/M"),
+    ("haskell", "map sum m"),
+    ("j", "+/\"1 m"),
+    ("k", "+/'m"),
+    ("python", "[sum(r) for r in m]"),
+    ("uiua", "≡/+M")
+  )),
+  ("run-lengths", (
+    ("bqn", "/⁼¯1++`»⊸≠v"),
+    ("apl2", "¯2-/((1,(1↓V)≠¯1↓V)/⍳⍴V),1+⍴V"),
+    ("haskell", "map length (group v)"),
+    ("j", "(1, 2 ~:/\\ v) #;.1 v"),
+    ("k", "#'(&1,1_~=':v)_v"),
+    ("python", "[len(list(g)) for _, g in itertools.groupby(v)]")
   )),
   ("running-max", (
     ("haskell", "scanl1 max v"),
@@ -1928,6 +2495,14 @@ counterparts := (
     ("rust", "xs.iter().sum::<i64>()"),
     ("uiua", "/+ v")
   )),
+  ("digit-sum", (
+    ("bqn", "+´10|⌊472÷10⋆↕3"),
+    ("apl2", "+/10 10 10⊤472"),
+    ("haskell", "sum (map digitToInt (show 472))"),
+    ("j", "+/ 10 10 10 #: 472"),
+    ("k", "+/10 10 10\\472"),
+    ("python", "sum(map(int, str(472)))")
+  )),
   ("sum-of-squares", (
     ("haskell", "sum (map (^ 2) v)"),
     ("python", "sum(x * x for x in v)"),
@@ -2024,6 +2599,14 @@ counterparts := (
       "rust",
       "{ let mut seen = HashSet::new(); v.iter().filter(|&&x| seen.insert(x)).collect::<Vec<_>>() }"
     )
+  )),
+  ("unique-mask", (
+    ("bqn", "∊v"),
+    ("apl2", "(V⍳V)=⍳⍴V"),
+    ("j", "~: v"),
+    ("k", "(v?v)=!#v"),
+    ("python", "[v.index(x) == i for i, x in enumerate(v)]"),
+    ("uiua", "◰V")
   )),
   ("use", (
     ("bqn", "•Import \"x.bqn\""),
