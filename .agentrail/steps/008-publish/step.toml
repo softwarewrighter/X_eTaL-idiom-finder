@@ -1,4 +1,4 @@
-number = 6
+number = 8
 slug = "publish"
 status = "pending"
 description = "Saga 1 step 5: just publish (pages/ as the gh-pages branch's only commit, as ..."

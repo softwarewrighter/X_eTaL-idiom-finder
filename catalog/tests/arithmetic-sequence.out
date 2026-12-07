@@ -1,0 +1,5 @@
+idiom: arithmetic-sequence
+program: 2 * o_ffsets 6
+output:
+0 2 4 6 8 10
+type: Int

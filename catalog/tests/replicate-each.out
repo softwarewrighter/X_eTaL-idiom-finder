@@ -1,0 +1,5 @@
+idiom: replicate-each
+program: n := 2 1 3; s := "abc"; n r_eplicate s
+output:
+aabccc
+type: Char

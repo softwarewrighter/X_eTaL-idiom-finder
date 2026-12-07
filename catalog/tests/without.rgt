@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run without"
+exit_code = 0

@@ -1,0 +1,9 @@
+idiom: words
+program: s := "to be or not"; (s != f_irst " ") p_artition s
+output:
+.>---------------------.
+| .>-. .>-. .>-. .>--. |
+| |to| |be| |or| |not| |
+| '--' '--' '--' '---' |
+'e---------------------'
+type: Box Char

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run replicate-each"
+exit_code = 0

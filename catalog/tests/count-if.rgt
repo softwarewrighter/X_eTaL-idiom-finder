@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run count-if"
+exit_code = 0

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run drop"
+exit_code = 0

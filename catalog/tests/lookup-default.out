@@ -1,0 +1,5 @@
+idiom: lookup-default
+program: k := 1 2 3; w := 10 20 30; x := 5; (k i_ndexOf x) s_elect w c_at 0
+output:
+0
+type: Int

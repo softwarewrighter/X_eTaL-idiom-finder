@@ -37,14 +37,26 @@ already documents, every one run by the pinned X_eTaL.
    minimum, median and mode beside the mean, written out in X_eTaL;
    counterparts in every language for maximum and minimum, in Haskell,
    Rust and Python for median and mode. Done: 53 idioms, 49 verified.
-5. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
+5. **haskell-idioms.** (Inserted at the user's request.) Everyday
+   Haskell (Prelude and Data.List) idioms X_eTaL says easily, with
+   Haskell, Rust and Python counterparts. Done: 27 idioms (take, drop,
+   first and last item, product, any, all, unique, remove items, right
+   and left folds, repeat a value, replicate each, zip with, running
+   maximum, sort by a key, lookup with a default, count what passes a
+   test, sum of squares, arithmetic sequence, sort descending,
+   palindrome, split into words, flatten, is it empty, take and drop
+   while); 80 idioms, 76 verified.
+6. **array-idioms.** (Inserted at the user's request.) Classic APL,
+   APL2, BQN, J and K idioms X_eTaL says easily, every array-language
+   counterpart run in its own interpreter.
+7. **site.** The finder's first page: `site/`, Rust/Yew on WebAssembly
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
    `just pages`, `just serve` (port 8493), `just browser-check`, in the
    gate.
-6. **publish.** `just publish` (the `gh-pages` branch) and
+8. **publish.** `just publish` (the `gh-pages` branch) and
    `just check-live`; the README's live link; GitHub Pages enabled.
-7. **release.** README status, plan review, Saga 2's steps, archive.
+9. **release.** README status, plan review, Saga 2's steps, archive.
 
 ## Later sagas (outline, not yet steps)
 

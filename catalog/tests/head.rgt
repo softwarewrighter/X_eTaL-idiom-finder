@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run head"
+exit_code = 0

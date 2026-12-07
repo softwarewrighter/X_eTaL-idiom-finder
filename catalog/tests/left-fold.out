@@ -1,0 +1,5 @@
+idiom: left-fold
+program: v := 1 2 3 4; '{ a b -> b - a } r_/ r_ev v
+output:
+-8
+type: Int

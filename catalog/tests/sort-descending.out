@@ -1,0 +1,5 @@
+idiom: sort-descending
+program: v := 3 1 4 1 5; r_ev s_ort v
+output:
+5 4 3 1 1
+type: Int

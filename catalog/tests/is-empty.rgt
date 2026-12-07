@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run is-empty"
+exit_code = 0

@@ -1,0 +1,5 @@
+idiom: sum-of-squares
+program: v := 3 1 4 1 5; '+ r_/ v * v
+output:
+52
+type: Int

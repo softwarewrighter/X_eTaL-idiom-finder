@@ -1,0 +1,5 @@
+idiom: take
+program: v := 3 1 4 1 5; 3 t_ake v
+output:
+3 1 4
+type: Int

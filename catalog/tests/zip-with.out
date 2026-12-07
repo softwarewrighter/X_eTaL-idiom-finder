@@ -1,0 +1,5 @@
+idiom: zip-with
+program: a := 1 2 3; b := 10 20 30; a + b
+output:
+11 22 33
+type: Int

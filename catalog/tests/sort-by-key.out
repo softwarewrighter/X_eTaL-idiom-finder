@@ -1,0 +1,5 @@
+idiom: sort-by-key
+program: k := 3 1 2; s := "abc"; (g_rade k) s_elect s
+output:
+bca
+type: Char

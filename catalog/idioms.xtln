@@ -4,9 +4,9 @@
 ## scripts with xetal data --json. Checked by scripts/catalog.py (just test).
 
 ## The idioms, a key each, in alphabetical order of their names.
-idioms := "iota" "lambda" "arithmetic" "binding" "call-function" "comment" "comparison" "compose" "conditional" "count" "define-function" "differences" "each" "filter" "index-of" "inner" "join-text" "map" "match" "max" "median" "member" "min" "mode" "mutation" "no-arguments" "format" "outer" "partial-application" "pattern-matching" "power" "print" "read-file" "read-line" "reshape" "reverse" "rotate" "running-sum" "self" "several-cases" "shape" "sort" "sum" "swap" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "use" "where" "write-file"
+idioms := "iota" "all" "lambda" "any" "arithmetic" "arithmetic-sequence" "binding" "call-function" "comment" "comparison" "compose" "conditional" "count" "count-if" "define-function" "differences" "drop" "drop-while" "each" "filter" "head" "flatten" "index-of" "inner" "is-empty" "join-text" "last" "left-fold" "lookup-default" "map" "match" "max" "median" "member" "min" "mode" "mutation" "no-arguments" "format" "outer" "palindrome" "partial-application" "pattern-matching" "power" "print" "product" "read-file" "read-line" "without" "repeat-value" "replicate-each" "reshape" "reverse" "right-fold" "rotate" "running-max" "running-sum" "self" "several-cases" "shape" "sort" "sort-by-key" "sort-descending" "words" "sum" "sum-of-squares" "swap" "take" "take-while" "numbers" "three-arguments" "mean-train" "transpose" "trap" "two-arguments" "unique" "use" "where" "write-file" "zip-with"
 ## The idioms' names, in the same order.
-idiomNames := "1 to n" "Anonymous function" "Arithmetic" "Binding" "Calling a function" "Comment" "Comparison" "Compose" "Conditional" "Count" "Defining a function" "Differences of neighbors" "Each" "Filter" "Index of" "Inner product" "Joining text" "Map" "Match" "Maximum" "Median" "Membership" "Minimum" "Mode" "Mutation" "No arguments" "Number to text" "Outer product" "Partial application" "Pattern matching" "Power (repeat)" "Print" "Read a file" "Read a line" "Reshape" "Reverse" "Rotate" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sum" "Swap arguments" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Use a library" "Where" "Write a file"
+idiomNames := "1 to n" "All" "Anonymous function" "Any" "Arithmetic" "Arithmetic sequence" "Binding" "Calling a function" "Comment" "Comparison" "Compose" "Conditional" "Count" "Count what passes a test" "Defining a function" "Differences of neighbors" "Drop" "Drop while" "Each" "Filter" "First item" "Flatten" "Index of" "Inner product" "Is it empty" "Joining text" "Last item" "Left fold" "Lookup with a default" "Map" "Match" "Maximum" "Median" "Membership" "Minimum" "Mode" "Mutation" "No arguments" "Number to text" "Outer product" "Palindrome" "Partial application" "Pattern matching" "Power (repeat)" "Print" "Product" "Read a file" "Read a line" "Remove items" "Repeat a value" "Replicate each" "Reshape" "Reverse" "Right fold" "Rotate" "Running maximum" "Running sum" "Self-reference" "Several cases" "Shape" "Sort" "Sort by a key" "Sort descending" "Split into words" "Sum" "Sum of squares" "Swap arguments" "Take" "Take while" "Text to numbers" "Three or more arguments" "Train: the mean" "Transpose" "Trap an error" "Two arguments" "Unique items" "Use a library" "Where" "Write a file" "Zip with"
 ## The languages counterparts are given in, a key each.
 languages := "bqn" "cpp" "apl2" "haskell" "j" "java" "javascript" "k" "python" "rust" "uiua"
 ## The languages' names, in the same order.
@@ -29,6 +29,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("all", (
+    ("name", "All"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "all every forall and reduce boolean haskell"),
+    (
+      "summary",
+      "Whether every item passes a test: and reduced over the test's results."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'& r_/ v > 0"),
+    ("output", "1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("lambda", (
     ("name", "Anonymous function"),
     ("kind", "xtl"),
@@ -47,6 +66,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("any", (
+    ("name", "Any"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "any some exists or reduce boolean haskell"),
+    (
+      "summary",
+      "Whether any item passes a test: or reduced over the test's results."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'| r_/ v > 4"),
+    ("output", "1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("arithmetic", (
     ("name", "Arithmetic"),
     ("kind", "xtl"),
@@ -60,6 +98,24 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("arithmetic-sequence", (
+    ("name", "Arithmetic sequence"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "sequence step range enumfromthento haskell"),
+    (
+      "summary",
+      "Numbers from 0 to 10 by 2: a range of offsets, scaled."
+    ),
+    ("xetal", "2 * o_ffsets 6"),
+    ("output", "0 2 4 6 8 10"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -172,6 +228,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("count-if", (
+    ("name", "Count what passes a test"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "count filter length how many test haskell"),
+    (
+      "summary",
+      "How many items pass a test: the sum of the test's ones and zeros."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'+ r_/ v > 2"),
+    ("output", "3"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("define-function", (
     ("name", "Defining a function"),
     ("kind", "xtl"),
@@ -200,6 +275,38 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("drop", (
+    ("name", "Drop"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "drop skip rest tail suffix haskell"),
+    ("summary", "All but the first n items."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "2 d_rop v"),
+    ("output", "4 1 5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("drop-while", (
+    ("name", "Drop while"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "dropwhile skip while and scan haskell"),
+    ("summary", "The items from the first that fails a test on."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "(n_ot '& s_\\ v < 4) r_eplicate v"),
+    ("output", "4 1 5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -232,6 +339,41 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("head", (
+    ("name", "First item"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "first head car haskell"),
+    ("summary", "The first item."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "f_irst v"),
+    ("output", "3"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("flatten", (
+    ("name", "Flatten"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "concat flatten enlist join boxes haskell"),
+    (
+      "summary",
+      "Boxed vectors joined into one: here the words of a text without their spaces."
+    ),
+    ("input", "s := \"to be or not\""),
+    ("xetal", "e_nlist (s != f_irst \" \") p_artition s"),
+    ("output", "tobeornot"),
+    ("type", "Char"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -273,6 +415,22 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("is-empty", (
+    ("name", "Is it empty"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "empty null none length zero haskell"),
+    ("summary", "Whether a vector has no items."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "0 = t_ally v"),
+    ("output", "0"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("join-text", (
     ("name", "Joining text"),
     ("kind", "xtl"),
@@ -286,6 +444,60 @@ entry := (
     (
       "source",
       "X_eTaL docs/idioms.md (915a075); Haskell counterpart written here"
+    ),
+    ("status", "verified")
+  )),
+  ("last", (
+    ("name", "Last item"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "last final end haskell"),
+    ("summary", "The last item: the first of the reversed vector."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "f_irst r_ev v"),
+    ("output", "5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("left-fold", (
+    ("name", "Left fold"),
+    ("kind", "xtl"),
+    ("category", "functions"),
+    ("tags", "foldl fold left reduce accumulate haskell"),
+    (
+      "summary",
+      "A function folded from the left: ((1 - 2) - 3) - 4, as a right fold of the reversed vector with the arguments swapped."
+    ),
+    ("input", "v := 1 2 3 4"),
+    ("xetal", "'{ a b -> b - a } r_/ r_ev v"),
+    ("output", "-8"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("lookup-default", (
+    ("name", "Lookup with a default"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "lookup dictionary default maybe frommaybe find haskell"),
+    (
+      "summary",
+      "The value for a key, or a default when the key is missing: a missing key's index is one past the end, where the default is."
+    ),
+    ("input", "k := 1 2 3; w := 10 20 30; x := 5"),
+    ("xetal", "(k i_ndexOf x) s_elect w c_at 0"),
+    ("output", "0"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -485,6 +697,22 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("palindrome", (
+    ("name", "Palindrome"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    ("tags", "palindrome reverse same backwards haskell"),
+    ("summary", "Whether a text reads the same backwards."),
+    ("input", "s := \"racecar\""),
+    ("xetal", "s m_atch r_ev s"),
+    ("output", "1"),
+    ("type", "Bool"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("partial-application", (
     ("name", "Partial application"),
     ("kind", "xtl"),
@@ -555,6 +783,22 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("product", (
+    ("name", "Product"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "product multiply reduce fold haskell"),
+    ("summary", "The product of a vector's items."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'* r_/ v"),
+    ("output", "60"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("read-file", (
     ("name", "Read a file"),
     ("kind", "xtl"),
@@ -583,6 +827,56 @@ entry := (
     ),
     ("status", "shown"),
     ("reason", "reads standard input")
+  )),
+  ("without", (
+    ("name", "Remove items"),
+    ("kind", "xtl"),
+    ("category", "searching"),
+    ("tags", "without remove except difference exclude haskell"),
+    (
+      "summary",
+      "The items that are not in another vector (every occurrence removed)."
+    ),
+    ("input", "v := 3 1 4 1 5; w := 1 5"),
+    ("xetal", "v w_ithout w"),
+    ("output", "3 4"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("repeat-value", (
+    ("name", "Repeat a value"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "replicate repeat fill copies haskell"),
+    ("summary", "A vector of n copies of one value."),
+    ("xetal", "3 r_eshape 7"),
+    ("output", "7 7 7"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("replicate-each", (
+    ("name", "Replicate each"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "replicate repeat each copies concatmap haskell"),
+    ("summary", "Each item repeated its own number of times."),
+    ("input", "n := 2 1 3; s := \"abc\""),
+    ("xetal", "n r_eplicate s"),
+    ("output", "aabccc"),
+    ("type", "Char"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
   )),
   ("reshape", (
     ("name", "Reshape"),
@@ -616,6 +910,25 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("right-fold", (
+    ("name", "Right fold"),
+    ("kind", "xtl"),
+    ("category", "functions"),
+    ("tags", "foldr fold right reduce haskell"),
+    (
+      "summary",
+      "A function folded from the right: 1 - (2 - (3 - 4)); X_eTaL's reduction is a right fold, as APL's is."
+    ),
+    ("input", "v := 1 2 3 4"),
+    ("xetal", "'- r_/ v"),
+    ("output", "-2"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("rotate", (
     ("name", "Rotate"),
     ("kind", "xtl"),
@@ -629,6 +942,22 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("running-max", (
+    ("name", "Running maximum"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "running maximum scan prefix max high water mark haskell"),
+    ("summary", "The largest item so far, at each position."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'m_ax s_\\ v"),
+    ("output", "3 3 4 4 5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -711,6 +1040,60 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("sort-by-key", (
+    ("name", "Sort by a key"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "sort by key sorton grade order haskell"),
+    (
+      "summary",
+      "Items put in the order of their keys: the keys' grade selects from the items."
+    ),
+    ("input", "k := 3 1 2; s := \"abc\""),
+    ("xetal", "(g_rade k) s_elect s"),
+    ("output", "bca"),
+    ("type", "Char"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("sort-descending", (
+    ("name", "Sort descending"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "sort descending reverse largest first haskell"),
+    ("summary", "A vector's items from largest to smallest."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "r_ev s_ort v"),
+    ("output", "5 4 3 1 1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("words", (
+    ("name", "Split into words"),
+    ("kind", "xtl"),
+    ("category", "text"),
+    ("tags", "words split tokens spaces partition haskell"),
+    ("summary", "A text split at its spaces, a box per word."),
+    ("input", "s := \"to be or not\""),
+    ("xetal", "(s != f_irst \" \") p_artition s"),
+    (
+      "output",
+      ".>---------------------.\n| .>-. .>-. .>-. .>--. |\n| |to| |be| |or| |not| |\n| '--' '--' '--' '---' |\n'e---------------------'"
+    ),
+    ("type", "Box Char"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("sum", (
     ("name", "Sum"),
     ("kind", "xtl"),
@@ -727,6 +1110,22 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("sum-of-squares", (
+    ("name", "Sum of squares"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "sum squares map reduce haskell"),
+    ("summary", "The sum of the items' squares."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "'+ r_/ v * v"),
+    ("output", "52"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("swap", (
     ("name", "Swap arguments"),
     ("kind", "xtl"),
@@ -740,6 +1139,41 @@ entry := (
     (
       "source",
       "X_eTaL demos/rosetta/data.xtln (915a075); Haskell counterpart written here, and Python, Rust where X_eTaL's tables had none"
+    ),
+    ("status", "verified")
+  )),
+  ("take", (
+    ("name", "Take"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    ("tags", "take first n prefix head haskell"),
+    ("summary", "The first n items."),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "3 t_ake v"),
+    ("output", "3 1 4"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
+  ("take-while", (
+    ("name", "Take while"),
+    ("kind", "xtl"),
+    ("category", "scans"),
+    ("tags", "takewhile prefix while and scan haskell"),
+    (
+      "summary",
+      "The items before the first that fails a test: an and-scan of the test marks them."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "('& s_\\ v < 4) r_eplicate v"),
+    ("output", "3 1"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
     ),
     ("status", "verified")
   )),
@@ -838,6 +1272,28 @@ entry := (
     ),
     ("status", "verified")
   )),
+  ("unique", (
+    ("name", "Unique items"),
+    ("kind", "xtl"),
+    ("category", "arrays"),
+    (
+      "tags",
+      "unique nub distinct deduplicate remove duplicates haskell"
+    ),
+    (
+      "summary",
+      "Each distinct item once, in order of first appearance."
+    ),
+    ("input", "v := 3 1 4 1 5"),
+    ("xetal", "u_nique v"),
+    ("output", "3 1 4 5"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
+  )),
   ("use", (
     ("name", "Use a library"),
     ("kind", "xtl"),
@@ -886,6 +1342,25 @@ entry := (
     ),
     ("status", "shown"),
     ("reason", "writes a file")
+  )),
+  ("zip-with", (
+    ("name", "Zip with"),
+    ("kind", "xtl"),
+    ("category", "arithmetic"),
+    ("tags", "zipwith zip pairwise elementwise add haskell"),
+    (
+      "summary",
+      "Two vectors combined item by item: arithmetic is already pairwise."
+    ),
+    ("input", "a := 1 2 3; b := 10 20 30"),
+    ("xetal", "a + b"),
+    ("output", "11 22 33"),
+    ("type", "Int"),
+    (
+      "source",
+      "Haskell's Prelude and Data.List; written here in X_eTaL, with Haskell, Rust and Python counterparts"
+    ),
+    ("status", "verified")
   ))
 )
 ## How other languages write each idiom, by idiom then language.
@@ -903,6 +1378,11 @@ counterparts := (
     ("rust", "for i in 1..=n"),
     ("uiua", "+1⇡n")
   )),
+  ("all", (
+    ("haskell", "all (> 0) v"),
+    ("python", "all(x > 0 for x in v)"),
+    ("rust", "v.iter().all(|&x| x > 0)")
+  )),
   ("lambda", (
     ("bqn", "{𝕩×𝕩}"),
     ("cpp", "[](int x) { return x * x; }"),
@@ -916,6 +1396,11 @@ counterparts := (
     ("rust", "|x| x * x"),
     ("uiua", "˙×")
   )),
+  ("any", (
+    ("haskell", "any (> 4) v"),
+    ("python", "any(x > 4 for x in v)"),
+    ("rust", "v.iter().any(|&x| x > 4)")
+  )),
   ("arithmetic", (
     ("cpp", "a + b * c"),
     ("haskell", "a + b * c"),
@@ -923,6 +1408,11 @@ counterparts := (
     ("javascript", "a + b * c"),
     ("python", "a + b * c"),
     ("rust", "a + b * c")
+  )),
+  ("arithmetic-sequence", (
+    ("haskell", "[0, 2 .. 10]"),
+    ("python", "range(0, 11, 2)"),
+    ("rust", "(0..=10).step_by(2)")
   )),
   ("binding", (
     ("cpp", "auto x = 5;"),
@@ -995,6 +1485,11 @@ counterparts := (
     ("rust", "xs.len()"),
     ("uiua", "⧻v")
   )),
+  ("count-if", (
+    ("haskell", "length (filter (> 2) v)"),
+    ("python", "sum(1 for x in v if x > 2)"),
+    ("rust", "v.iter().filter(|&&x| x > 2).count()")
+  )),
   ("define-function", (
     ("cpp", "int sq(int x) { return x * x; }"),
     ("haskell", "sq x = x * x"),
@@ -1014,6 +1509,16 @@ counterparts := (
     ("python", "[b - a for a, b in zip(xs, xs[1:])]"),
     ("rust", "xs.windows(2).map(|w| w[1] - w[0])")
   )),
+  ("drop", (
+    ("haskell", "drop 2 v"),
+    ("python", "v[2:]"),
+    ("rust", "v.iter().skip(2)")
+  )),
+  ("drop-while", (
+    ("haskell", "dropWhile (< 4) v"),
+    ("python", "list(itertools.dropwhile(lambda x: x < 4, v))"),
+    ("rust", "v.iter().skip_while(|&&x| x < 4)")
+  )),
   ("each", (
     ("bqn", "F¨v"),
     ("apl2", "F¨V"),
@@ -1031,6 +1536,12 @@ counterparts := (
     ("javascript", "xs.filter(x => x % 2 === 0)"),
     ("python", "[x for x in xs if x % 2 == 0]"),
     ("rust", "xs.iter().filter(|x| *x % 2 == 0)")
+  )),
+  ("head", (("haskell", "head v"), ("python", "v[0]"), ("rust", "v[0]"))),
+  ("flatten", (
+    ("haskell", "concat (words s)"),
+    ("python", "\"\".join(s.split())"),
+    ("rust", "s.split_whitespace().collect::<String>()")
   )),
   ("index-of", (
     ("bqn", "v⊐x"),
@@ -1052,6 +1563,7 @@ counterparts := (
     ("rust", "a.iter().zip(&b).map(|(x, y)| x * y).sum::<i64>()"),
     ("uiua", "/+×a b (the dot product of two vectors)")
   )),
+  ("is-empty", (("haskell", "null v"), ("python", "not v"), ("rust", "v.is_empty()"))),
   ("join-text", (
     ("cpp", "s + t"),
     ("haskell", "s ++ t"),
@@ -1059,6 +1571,17 @@ counterparts := (
     ("javascript", "s + t"),
     ("python", "s + t"),
     ("rust", "format!(\"{s}{t}\")")
+  )),
+  ("last", (("haskell", "last v"), ("python", "v[-1]"), ("rust", "v.last()"))),
+  ("left-fold", (
+    ("haskell", "foldl1 (-) v"),
+    ("python", "functools.reduce(lambda acc, x: acc - x, v)"),
+    ("rust", "v.iter().copied().reduce(|acc, x| acc - x)")
+  )),
+  ("lookup-default", (
+    ("haskell", "fromMaybe 0 (lookup x (zip k w))"),
+    ("python", "dict(zip(k, w)).get(x, 0)"),
+    ("rust", "k.iter().position(|&y| y == x).map_or(0, |i| w[i])")
   )),
   ("map", (
     ("cpp", "xs | std::views::transform(f)"),
@@ -1175,6 +1698,11 @@ counterparts := (
     ),
     ("uiua", "⊞× a b")
   )),
+  ("palindrome", (
+    ("haskell", "s == reverse s"),
+    ("python", "s == s[::-1]"),
+    ("rust", "s.chars().eq(s.chars().rev())")
+  )),
   ("partial-application", (
     ("cpp", "auto two_to = std::bind_front(pow, 2);"),
     ("haskell", "twoTo = pow 2"),
@@ -1214,6 +1742,11 @@ counterparts := (
     ("rust", "println!(\"{x}\");"),
     ("uiua", "&p v")
   )),
+  ("product", (
+    ("haskell", "product v"),
+    ("python", "math.prod(v)"),
+    ("rust", "v.iter().product::<i64>()")
+  )),
   ("read-file", (
     ("bqn", "•FChars f"),
     ("cpp", "std::ifstream f(p); /* read */"),
@@ -1240,6 +1773,24 @@ counterparts := (
     ("rust", "io::stdin().read_line(&mut s)"),
     ("uiua", "&sc")
   )),
+  ("without", (
+    ("haskell", "filter (`notElem` w) v"),
+    ("python", "[x for x in v if x not in w]"),
+    ("rust", "v.iter().filter(|&&x| !w.contains(&x))")
+  )),
+  ("repeat-value", (
+    ("haskell", "replicate 3 7"),
+    ("python", "[7] * 3"),
+    ("rust", "vec![7; 3]")
+  )),
+  ("replicate-each", (
+    ("haskell", "concat (zipWith replicate n s)"),
+    ("python", "\"\".join(c * k for c, k in zip(s, n))"),
+    (
+      "rust",
+      "s.chars().zip(&n).flat_map(|(c, &k)| std::iter::repeat(c).take(k))"
+    )
+  )),
   ("reshape", (
     ("bqn", "2‿3⥊v"),
     ("apl2", "2 3⍴V"),
@@ -1260,6 +1811,11 @@ counterparts := (
     ("rust", "v.iter().rev()"),
     ("uiua", "⇌v")
   )),
+  ("right-fold", (
+    ("haskell", "foldr1 (-) v"),
+    ("python", "functools.reduce(lambda acc, x: x - acc, reversed(v))"),
+    ("rust", "v.iter().rev().copied().reduce(|acc, x| x - acc)")
+  )),
   ("rotate", (
     ("bqn", "1⌽v"),
     ("apl2", "1⌽V"),
@@ -1269,6 +1825,14 @@ counterparts := (
     ("python", "v[1:] + v[:1]"),
     ("rust", "v.rotate_left(1)"),
     ("uiua", "↻1 v")
+  )),
+  ("running-max", (
+    ("haskell", "scanl1 max v"),
+    ("python", "list(itertools.accumulate(v, max))"),
+    (
+      "rust",
+      "v.iter().scan(i64::MIN, |m, &x| { *m = (*m).max(x); Some(*m) })"
+    )
   )),
   ("running-sum", (
     ("bqn", "+` v"),
@@ -1333,6 +1897,24 @@ counterparts := (
     ("rust", "xs.sort();"),
     ("uiua", "⍆v")
   )),
+  ("sort-by-key", (
+    ("haskell", "map snd (sortOn fst (zip k s))"),
+    ("python", "\"\".join(c for _, c in sorted(zip(k, s)))"),
+    (
+      "rust",
+      "{ let mut p: Vec<_> = k.iter().zip(s.chars()).collect(); p.sort_by_key(|&(k, _)| *k); p.into_iter().map(|(_, c)| c).collect::<String>() }"
+    )
+  )),
+  ("sort-descending", (
+    ("haskell", "sortBy (comparing Down) v"),
+    ("python", "sorted(v, reverse=True)"),
+    ("rust", "v.sort_by(|a, b| b.cmp(a))")
+  )),
+  ("words", (
+    ("haskell", "words s"),
+    ("python", "s.split()"),
+    ("rust", "s.split_whitespace()")
+  )),
   ("sum", (
     ("bqn", "+´ v"),
     ("cpp", "std::accumulate(xs.begin(), xs.end(), 0)"),
@@ -1346,6 +1928,11 @@ counterparts := (
     ("rust", "xs.iter().sum::<i64>()"),
     ("uiua", "/+ v")
   )),
+  ("sum-of-squares", (
+    ("haskell", "sum (map (^ 2) v)"),
+    ("python", "sum(x * x for x in v)"),
+    ("rust", "v.iter().map(|x| x * x).sum::<i64>()")
+  )),
   ("swap", (
     ("bqn", "x F˜ y"),
     ("apl2", "not directly expressible"),
@@ -1355,6 +1942,16 @@ counterparts := (
     ("python", "f(y, x)"),
     ("rust", "f(y, x)"),
     ("uiua", "˜F x y")
+  )),
+  ("take", (
+    ("haskell", "take 3 v"),
+    ("python", "v[:3]"),
+    ("rust", "v.iter().take(3)")
+  )),
+  ("take-while", (
+    ("haskell", "takeWhile (< 4) v"),
+    ("python", "list(itertools.takewhile(lambda x: x < 4, v))"),
+    ("rust", "v.iter().take_while(|&&x| x < 4)")
   )),
   ("numbers", (
     ("bqn", "•ParseFloat t"),
@@ -1420,6 +2017,14 @@ counterparts := (
     ("python", "pow(2, 10)"),
     ("rust", "pow(2, 10)")
   )),
+  ("unique", (
+    ("haskell", "nub v"),
+    ("python", "list(dict.fromkeys(v))"),
+    (
+      "rust",
+      "{ let mut seen = HashSet::new(); v.iter().filter(|&&x| seen.insert(x)).collect::<Vec<_>>() }"
+    )
+  )),
   ("use", (
     ("bqn", "•Import \"x.bqn\""),
     ("cpp", "#include <vector>"),
@@ -1453,5 +2058,10 @@ counterparts := (
     ("javascript", "fs.writeFileSync(p, s)"),
     ("python", "open(p, \"w\").write(s)"),
     ("rust", "fs::write(p, s)")
+  )),
+  ("zip-with", (
+    ("haskell", "zipWith (+) a b"),
+    ("python", "[x + y for x, y in zip(a, b)]"),
+    ("rust", "a.iter().zip(&b).map(|(x, y)| x + y)")
   ))
 )

@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run arithmetic-sequence"
+exit_code = 0

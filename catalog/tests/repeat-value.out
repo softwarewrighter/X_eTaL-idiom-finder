@@ -1,0 +1,5 @@
+idiom: repeat-value
+program: 3 r_eshape 7
+output:
+7 7 7
+type: Int

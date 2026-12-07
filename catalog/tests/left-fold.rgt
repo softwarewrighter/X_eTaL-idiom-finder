@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run left-fold"
+exit_code = 0

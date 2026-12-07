@@ -1,0 +1,5 @@
+idiom: palindrome
+program: s := "racecar"; s m_atch r_ev s
+output:
+1
+type: Bool

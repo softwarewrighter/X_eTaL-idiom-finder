@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run unique"
+exit_code = 0

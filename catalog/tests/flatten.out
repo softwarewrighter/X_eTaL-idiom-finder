@@ -1,0 +1,5 @@
+idiom: flatten
+program: s := "to be or not"; e_nlist (s != f_irst " ") p_artition s
+output:
+tobeornot
+type: Char

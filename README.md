@@ -51,11 +51,13 @@ Starting. The repository has its process (agentrail, `CLAUDE.md`), its
 scope ([`docs/scope.md`](docs/scope.md)) and its plan
 ([`docs/plan.md`](docs/plan.md)), and its tasks: X_eTaL and
 X_eTaL-libraries pinned, `just eval` and the gate; and its catalog,
-[`catalog/idioms.xtln`](catalog/idioms.xtln): 53 idioms, the ones
-X_eTaL's own docs show (its idioms table and Rosetta stone) and the
-statistics beside the mean (maximum, minimum, median, mode), each with
-its counterparts in up to eleven languages (APL, BQN, J, K, Uiua,
-Haskell, Rust, Python, JavaScript, Java, C++). 49 run with the pinned
+[`catalog/idioms.xtln`](catalog/idioms.xtln): 80 idioms, the ones
+X_eTaL's own docs show (its idioms table and Rosetta stone), the
+statistics beside the mean (maximum, minimum, median, mode) and 27
+everyday Haskell idioms that X_eTaL says easily (take, drop, folds,
+any and all, nub, takeWhile, sortOn, lookup with a default, words ...),
+each with its counterparts in up to eleven languages (APL, BQN, J, K,
+Uiua, Haskell, Rust, Python, JavaScript, Java, C++). 76 run with the pinned
 X_eTaL, their outputs and types checked; 3 are shown but not run
 (reading a file, reading a line, writing a file); 1 is not applicable
 (pattern matching), with the reason. No site yet: next is the first

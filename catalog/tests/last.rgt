@@ -1,0 +1,2 @@
+command = "../../scripts/catalog.py run last"
+exit_code = 0
