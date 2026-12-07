@@ -1,0 +1,1 @@
+27 Haskell idioms added in X_eTaL, each verified and baselined, with Haskell/Rust/Python counterparts; catalog 80 idioms, 76 verified. Next: array-idioms (classic APL/APL2/BQN/J/K, counterparts run in their interpreters).
