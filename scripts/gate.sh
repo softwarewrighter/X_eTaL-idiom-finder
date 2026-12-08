@@ -17,6 +17,8 @@ echo "ok: xetal $(cut -c1-7 XETAL_COMMIT), libraries $(cut -c1-7 LIBRARIES_COMMI
 echo "ok: xetal evaluates"
 "$root/scripts/test-catalog.sh"
 "$root/scripts/check-pages.sh"
+(cd "$root/site" && cargo test -q 2>&1 | grep -E "^test result|FAILED|panicked" ; exit "${PIPESTATUS[0]}")
+"$root/scripts/browser-check.sh"
 "$root/scripts/check-warnings.sh" >/dev/null || { "$root/scripts/check-warnings.sh"; exit 1; }
 echo "ok: no warnings"
 "$root/scripts/check-spelling.py" --self-test

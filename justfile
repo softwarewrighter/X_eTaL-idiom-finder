@@ -41,7 +41,7 @@ idiom id:
 catalog:
     @bin/xetal data --json catalog/idioms.xtln
 
-# Build the live site into pages/ (committed; a push to main deploys it)
+# Build the live site into pages/ (Yew on WebAssembly; committed, a push to main deploys it)
 pages:
     scripts/build-pages.sh
 
@@ -49,9 +49,17 @@ pages:
 check-pages:
     scripts/check-pages.sh
 
-# Serve pages/ at http://127.0.0.1:8493/ (this repository's port)
+# Serve the finder locally, rebuilt on change: http://127.0.0.1:8493/ (this repository's port)
 serve port="8493":
-    cd pages && uv run --no-project python3 -m http.server {{port}} --bind 127.0.0.1
+    cd site && trunk serve --release --port {{port}} --address 127.0.0.1
+
+# The site's model tests, natively: every verified idiom run by the pinned xetal-play as recorded
+test-site:
+    cd site && cargo test -q
+
+# Load the built pages/ in headless Chrome: every verified idiom runs in the browser as recorded
+browser-check:
+    scripts/browser-check.sh
 
 # The published finder in headless Chrome: all its idioms show (after a deploy)
 check-live *url:

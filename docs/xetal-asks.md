@@ -25,4 +25,4 @@ the reason, not asked for here.
 
 | # | Status | Kind | Ask | Idioms | Workaround |
 | - | ------ | ---- | --- | ------ | ---------- |
-| - | - | - | none yet | - | - |
+| 1 | open | feature | The playground opens a program given in its URL (for example `#src=` with the program encoded), so a page can link to it with code filled in | every idiom (a card's "open in the playground" link) | the finder's cards run and edit idioms themselves; its page links to the playground without a program |

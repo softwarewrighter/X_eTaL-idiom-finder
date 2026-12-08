@@ -1,6 +1,6 @@
 number = 9
 slug = "site"
-status = "pending"
+status = "in-progress"
 description = "Saga 1 step 8: the finder's first page, as ../X_eTaL-algorithms/site: Rust/Ye..."
 role = "production"
 context_files = []

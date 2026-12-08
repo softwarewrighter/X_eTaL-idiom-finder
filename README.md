@@ -80,9 +80,10 @@ X_eTaL, their outputs and types checked; 3 are shown but not run
 (reading a file, reading a line, writing a file); 1 is not applicable
 (pattern matching), with the reason. The finder is
 [live](https://softwarewrighter.github.io/X_eTaL-idiom-finder/): search
-the catalog and see each idiom's X_eTaL, its recorded output and its
-counterparts. Next: running and editing idioms in the browser
-(WebAssembly), so the page computes the outputs itself.
+the catalog (a search can be shared: `?q=leetcode`); every verified
+idiom runs in your browser by the pinned X_eTaL compiled to
+WebAssembly, its output checked against the one recorded at the
+command line; edit any idiom and run it again (Ctrl or Cmd + Enter).
 
 ## Build
 
@@ -109,14 +110,20 @@ The site:
 
 ```bash
 just pages           # build the site into pages/ (committed; a push to main deploys it)
-just serve           # the finder at http://127.0.0.1:8493/ (this repository's port)
-just check-live      # the published finder shows every idiom (headless Chrome)
+just serve           # the finder at http://127.0.0.1:8493/, rebuilt on change (this repository's port)
+just test-site       # the site's model: every verified idiom run by xetal-play as recorded
+just browser-check   # pages/ in headless Chrome: every verified idiom runs as recorded
+just check-live      # the same checks on the published finder
 just screenshot      # images/finder.png from the live page
 ```
 
+The site is `site/`, a Rust/Yew app on WebAssembly with the pinned
+X_eTaL's `xetal-play` and the catalog compiled in, built by trunk.
 `pages/` is built locally and committed; a push to `main` that changes
 it runs `.github/workflows/pages.yml`, which deploys it to GitHub Pages
-(nothing is built on GitHub). The gate checks that `pages/` is current.
+(nothing is built on GitHub). The gate checks that `pages/` is current
+(`pages/INPUTS`, a fingerprint of what it is built from) and runs the
+site's checks.
 
 Needs: Rust (cargo, the wasm32-unknown-unknown target),
 [trunk](https://trunkrs.dev), Google Chrome (the browser check),

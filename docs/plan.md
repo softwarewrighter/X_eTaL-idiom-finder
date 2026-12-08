@@ -80,7 +80,16 @@ already documents, every one run by the pinned X_eTaL.
    with the pinned `xetal-play`; the catalog compiled in, search by
    words, a card per idiom running its X_eTaL in the browser, editable;
    `just pages`, `just serve` (port 8493), `just browser-check`, in the
-   gate.
+   gate. Done: `site/` (Yew 0.21, the pinned xetal-play and xetal-grid,
+   the catalog compiled in by build.rs through `xetal data --json`);
+   search by words with `?q=` kept in the URL; every verified idiom run
+   in the browser on load and checked against its recorded output (a
+   box compared in ASCII), its type from the checker; each card
+   editable, Run, Ctrl or Cmd + Enter, Reset; X_eTaL's errors shown.
+   `just test-site` (all 116 verified idioms run by xetal-play with
+   their recorded outputs and types), `just browser-check` (headless
+   Chrome: 116 of 116 as recorded, no failed run), `just check-pages`
+   by an input fingerprint (pages/INPUTS); all in the gate. Deployed.
 10. **publish.** The site deployed the way publish-now deploys
    (`pages/` committed, the Actions workflow), `just check-live`, the
    README's screenshot retaken.

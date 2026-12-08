@@ -107,20 +107,22 @@ In the order they will be built:
 
 ## Running an idiom
 
-Each idiom's card shows its X_eTaL (plain ASCII and decorated, as the
-X_eTaL playground draws it), runs it in the browser with the pinned
-`xetal-play` compiled to WebAssembly, lets the reader edit the input or
-the code and run again, and links to the X_eTaL playground with the
-code filled in. A macro idiom shows its call, the source it expands
+Each idiom's card shows its X_eTaL, runs it in the browser with the
+pinned `xetal-play` compiled to WebAssembly (a verified idiom at once,
+its output checked against the recorded one; an idiom that reads or
+writes outside the page when asked), and lets the reader edit the input
+or the code and run again. The page links to the X_eTaL playground;
+opening an idiom there with its code filled in waits on the playground
+reading a program from its URL (`docs/xetal-asks.md`). A macro idiom shows its call, the source it expands
 to, and the result of running that.
 
 ## The site
 
 As in X_eTaL-algorithms and X_eTaL-data-structures: a Rust/Yew app on
-WebAssembly under `site/`, built with trunk into `pages/` (not
-tracked), published as the `gh-pages` branch (`just publish`), checked
-in headless Chrome locally (`just browser-check`) and after publishing
-(`just check-live`). This repository's local port is **8493**.
+WebAssembly under `site/`, built with trunk into `pages/`, which is
+committed and deployed by a GitHub Actions workflow on a push to main
+(as X_eTaL-extensions does), checked in headless Chrome locally (`just
+browser-check`) and after the deploy (`just check-live`). This repository's local port is **8493**.
 
 ## Dependencies
 

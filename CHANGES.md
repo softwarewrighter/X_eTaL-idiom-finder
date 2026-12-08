@@ -12,6 +12,7 @@ of the pinned X_eTaL or X_eTaL-libraries.
 
 ## 2026-12-07
 
+- 16:00 `site` The finder runs idioms in the browser (Saga 1 step 9): `site/`, a Rust/Yew app on WebAssembly with the pinned xetal-play, the catalog compiled in (build.rs, `xetal data --json`); search with `?q=` in the URL; every verified idiom run on load and checked against its recorded output and type; each card editable and re-run (Run, Ctrl or Cmd + Enter, Reset), X_eTaL's errors shown. `just pages` builds it by trunk into pages/ (committed, replacing the static page; `static/` removed) with `pages/INPUTS`, a fingerprint `just check-pages` compares; `just test-site` (116 of 116 verified idioms run by xetal-play as recorded, types too), `just browser-check` (headless Chrome, 116 of 116 as recorded), both in the gate; `just serve` is trunk serve on 8493; `just check-live` runs the browser check on the live page. Asks: the playground opening a program from its URL. README, scope, plan.
 - 08:40 `chore` Complete step 8 (publish-now); step 9 (site: running idioms in the browser) is next.
 - 08:39 `docs` README: the live finder's link and a screenshot (images/finder.png, taken by `just screenshot` from the live page) near the top; the build section says how the site is built and deployed. CLAUDE.md's step-end and commands, plan (step 8 publish-now).
 - 08:42 `fix` The 18 problem idioms' catalog entries, README and plan, which 9ba2cc1 missed (a `git rebase --autostash` restored the staged changes unstaged); main and the live page agree again. `.apl.history` ignored.
