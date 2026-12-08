@@ -1,6 +1,6 @@
 number = 10
 slug = "publish"
-status = "pending"
+status = "in-progress"
 description = "Saga 1 step 9: publish through GitHub Actions (the user set Pages to deploy f..."
 role = "production"
 context_files = []

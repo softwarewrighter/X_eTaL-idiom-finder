@@ -1,0 +1,1 @@
+Yew/WebAssembly finder: site/ with the pinned xetal-play, catalog compiled in, search with ?q=, every verified idiom run in the browser and checked against its recorded output and type, cards editable and re-run. pages/ by trunk (committed, INPUTS fingerprint), test-site and browser-check in the gate. Deployed by Actions; check-live: 116 of 116 run as recorded on the live page.

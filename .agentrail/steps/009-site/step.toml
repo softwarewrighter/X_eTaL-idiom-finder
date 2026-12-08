@@ -1,8 +1,9 @@
 number = 9
 slug = "site"
-status = "in-progress"
+status = "completed"
 description = "Saga 1 step 8: the finder's first page, as ../X_eTaL-algorithms/site: Rust/Ye..."
 role = "production"
 context_files = []
 created_at = "2026-12-06T11:09:21"
-commits = []
+completed_at = "2026-12-07T16:03:43"
+commits = ["1f36c6e5d2be6c30391c00b5a6aceae16048396c"]
